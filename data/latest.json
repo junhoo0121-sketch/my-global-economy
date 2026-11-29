@@ -1,34 +1,7 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T05:35:58.761699+09:00",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T05:37:44.536583+09:00",
   "articles": [
-    {
-      "region": "미국",
-      "title": "Boom or Bubble? Understanding AI and the U.S. Economy - Council on Foreign Relations",
-      "title_ko": "붐인가 버블인가? AI와 미국 경제의 이해 - 외교협회",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSHdwemMwTHVoTXF6OGM3d21tZ0Yzc1g3dXl6VkcwN2kyeHNsMWxKVXFaTUpfQ1k1QTNfMkhhRVhxVkNTMi1tTVpZS1ZNTjJUZHpZUjU1bzJjSzY0UGFjd1F6dVNTdThCcHBZS0dQNGcwSk1vcVk3Q1hnVmtsLUlIc2tDZXR6ejQ?oc=5",
-      "source": "Council on Foreign Relations",
-      "published": "Mon, 23 Nov 2026 15:00:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Why are investors freaking out even as the U.S. economy surges? - CBS News",
-      "title_ko": "미국 경제가 급등하는데 왜 투자자들은 겁을 먹고 있는 걸까? - CBS 뉴스",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTTFwUEpMWjI1TFJzbVRra3BraEh3czZ6ZGpWNmItT2pMeDhlOWdEb0hneXhtaDhncmhiMDlmcDRENlJlMl9hLTd0anlDQXpqWDRYb1RsUEZTSUpoSXhsaEF1VTFKZVN1TlQ1Yg?oc=5",
-      "source": "CBS News",
-      "published": "Wed, 25 Nov 2026 19:45:38 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "2027 economic and market outlook - Fidelity Investments",
-      "title_ko": "2027년 경제 및 시장 전망 - Fidelity Investments",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNazk1SWlkR0kxVUJrdThCMmhUVi12eXJ4ZS1haHNtbmdMelRQN3RwQkd4RlRlaVhxOEhjcUtYMVdMZU5KeEFiMFlPVVVCaUtJdVlXS2N2NGVMSEFxSml5djNGbnlXQVMwVnBZV3lDMmRuZDcyVUxRQ1F2VkVHZGFGX18xNDI3clQ2N011ZjlaOEs?oc=5",
-      "source": "Fidelity Investments",
-      "published": "Wed, 25 Nov 2026 15:33:47 GMT"
-    },
     {
       "region": "미국",
       "title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
@@ -40,12 +13,48 @@
     },
     {
       "region": "미국",
-      "title": "How exposed is the US economy to an AI market crash? - TheBanker.com",
-      "title_ko": "미국 경제는 AI 시장 붕괴에 얼마나 노출되어 있습니까? - TheBanker.com",
+      "title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
+      "title_ko": "닷컴 붕괴보다 더 나쁜 것: AI 붕괴가 경제에 미치는 영향 - WSJ",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LZWtDVno3MUdNZXVKV09xS1lDY1ZsTWsxNHRvMEFUMjdlS1NjLWJBTUFUbG90NmJscTI4cGxuaXFCQ1otRmFxVkZvN2piMnFRUFFlYU5vQUN3VENLTm9YZ1FmdzZWbVFZLWpWU3FLUWstZjBwY0pjNDNR?oc=5",
-      "source": "TheBanker.com",
-      "published": "Mon, 23 Nov 2026 15:17:47 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblNwWDM3MlF0WmxWbGJCZFR5RDN1R29oOUdmRkFURTZqdTQ5VnpnVUU1bTNWRi0yMGJ6NFRkcnJmb1Mzc2FiZTd2YlJkeXBYQ1RlNDZZNG1GaWFOa3Z1MWJ0c085TDExQTd2VmVZd28zX3FPRllMa29GS2h4ZFdjSmcyemx2Vm1BNE5IbXBBVDY4TldqQTl1bUw5TFVnaERQVjZUX19zV2JnQzFm?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 25 Nov 2026 02:03:23 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "Weekly market commentary - BlackRock",
+      "title_ko": "주간 시장 논평 - BlackRock",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
+      "source": "BlackRock",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
+      "title_ko": "새로운 인플레이션 데이터는 도널드 트럼프 대통령의 경제와 AI 기반 주식 시장에 걱정스러운 소식을 가져옵니다.",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
+      "source": "The Motley Fool",
+      "published": "Sat, 28 Nov 2026 09:06:02 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason - The Globe and Mail",
+      "title_ko": "AI 주식의 약세장은 국제 ETF에 좋은 소식이 될 수 있습니다 - 이 한 가지 큰 이유 때문에 - The Globe and Mail",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTkE3bmZsY3ZXb0hzbzdGSGd5cU9FVXZDcVFUZXYySkhRdXRXLXExanpqZjFFUEFvLXpwNlZ6ZF95WlRiaWVlcUt0U0Jzak05WElIRU1YX0NNcFNBaEFTOEdfUlVyZ25YMEQ5cUM4WGh2RjdjSW5uQ3pqaE80YjFBTjlaOW5wNG9RQ0hDcjBKWVlEWTFOR0E2V1oxaGd2M2tVV1ZDWGQ0UnZqQVNrOTUwMGlpeHpRTDNwbUowMVVuSWtPaFJiZFo4bEthVlFmalU1UTVxYlFDcmY1dHR1dDduc2ZMMGV5MEx1R1NwT2JGVEhEZmRRcEMzejVwNUx6NzJrZUkzbWR4TQ?oc=5",
+      "source": "The Globe and Mail",
+      "published": "Sun, 29 Nov 2026 17:07:11 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
+      "title_ko": "미국 기업은 중국 가계를 통해 부자가 됐다. 그들은 문을 닫고 있어요. - 비즈니스 인사이더",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
+      "source": "Business Insider",
+      "published": "Sun, 29 Nov 2026 10:33:00 GMT"
     },
     {
       "region": "중국",
@@ -76,26 +85,26 @@
     },
     {
       "region": "중국",
-      "title": "China’s Economy Disappoints With New Stimulus Yet to Kick In - Bloomberg.com",
-      "title_ko": "중국 경제, 아직 시작되지 않은 새로운 부양책에 실망 - Bloomberg.com",
+      "title": "Does a crummy economy threaten China’s social contract? - The Economist",
+      "title_ko": "형편없는 경제가 중국의 사회계약을 위협하는가? - 이코노미스트",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjFiTE1FdTd4TV93WnROMERVZXMtQzdSZDRTOTh3cVhocV9Sb1NSRVVGelJYamtpWkwyLWc5WTc2MGRWVUJWckNkVVJTOVBUZTNuN3Jxdl92R1E3dWRySnk3RTAyZ3BlVVI2bGZKbjJKb0U4WkNSS1VJU3dQZ1B2eUJXaUF3TVZaWk4zS0N5RlVVSWRlcXZ4UkZQYl9nQkxrRkFxNF93dm94c0NLWEdCa1d3X2Z2UQ?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Sun, 15 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "The AI bust is a growing threat to China’s economy and a ‘moment of real danger’ for President Xi - Fortune",
-      "title_ko": "AI 붕괴는 중국 경제에 점점 더 큰 위협이 되고 있으며 시 주석에게 '실질적인 위험의 순간'입니다 - Fortune",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZG5tbmx0N1dqVUw3NEtYNF9DU21hdXZNMlIzX21VV1ZrTG5wNWNlT0V2VVhhOFBsUjdHMFFaZW1sQVg1b2xZeWlodm1tREVoWTluTHhZWnMzVUl6a2JqcE5nblpZS1hlSjZRS2ZqNV95OFBTa05wUlpWMWJrUmlnTDhHazRXWEpHZW5yV1hPWGx4a21XYnZV?oc=5",
-      "source": "Fortune",
-      "published": "Sat, 21 Nov 2026 21:45:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkZ6Q3FPbzIwSDBQVnY3SFc0Y0tDSUlXdzNLLXBLMzdwYkZBaXAxYUN1cTRLYjg4THVtVk1od3ZvSFpUNGdwaEs3ZVBkelZDMkJWc3hnR25yRV9nbi1iMkVFWDItNmtXLTViOXRmLThxSG5fZ3VzV1I1VnJIQUlJTU05bE5Cc1UyNF9uN3hlYW50U1NKYUpPTmhmMkw?oc=5",
+      "source": "The Economist",
+      "published": "Mon, 23 Nov 2026 17:54:19 GMT"
     },
     {
       "region": "유럽",
-      "title": "European Central Bank Chooses Pablo Hernández de Cos as Next President - The New York Times",
-      "title_ko": "유럽중앙은행, 차기 총재로 파블로 에르난데스 데 코스 선택 - The New York Times",
+      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
+      "title_ko": "ECB는 인플레이션 전망이 '상당히' 개선되지 않는 한 추가 금리 인상이 필요하다고 판단 - WSJ",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+      "source": "WSJ",
+      "published": "Sat, 28 Nov 2026 23:22:09 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "Europe Assembles a New Team to Steer Its Economy - The New York Times",
+      "title_ko": "유럽, 경제를 이끌 새로운 팀 구성 - The New York Times",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcldadmZ3enZsMDN0X3N2VXJsUnhGSjR6N1VHek1HU0kzdmhFanM2cExXa3lxZ2pvUFhULTlaZFlQQ2c3Nzc2RWtmdVA0SWt6RndQckRRRHg3ZW9iYlBwODdGeHd1OXNGbmwzQ2lxaGh5ZnA2VThsbW5nLUtocnRsaA?oc=5",
       "source": "The New York Times",
@@ -127,15 +136,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpudUw3QkoyTGVqN3hoN3lmcFR3bDNGMFpxSzVsd3JrajNuTHp5dVg3WWVieklUeG1RdlNPbnVCeFVQZEZmeTItU0h2ZDAzRlAxSVdNTUs0TGNybExrVVc3Z2ZneXV1TFp0SHRLS294VWZiQzBMdVdidzY3MUZSMVRrVW5oUDl1ZVI3Tm84RWZZYl8xNVhRMGhrZmNVaS1rbHpB0gGoAUFVX3lxTE55RDFtNjlya2haWHhybjRodGJGcUFJR2tpOFVGc2FqRnJEMGotRXEtdVh0TnNWLVVUcVBiNk10X1pPR2ZnOHY4blYtR05SYWs0WXhNYWdGSjVLNTM4SXlSOURrWXJCajNLaUljYWtwMFNZUzZqb2pPQkZ2QUZtM3FCeVdyYkZ3YnZPYVJ2d3RSSFV4WnZQUmM2Zlo2cS12ZWhEbEJqcTczVw?oc=5",
       "source": "Al Jazeera",
       "published": "Thu, 26 Nov 2026 18:04:02 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Spain’s Pablo Hernández de Cos wins race to be next ECB president - The Guardian",
-      "title_ko": "스페인의 파블로 에르난데스 데 코스, 차기 ECB 총재 선거에서 승리 - The Guardian",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3FuRF9nbl9LcE55WGZSN2NNT1pJbnFXcUx5VHAyR0dsenQ2Y0hyYVo4X3VIZDgzTWNxWlpWS1hFWlRhSm9PVXJlazZCUWtzamFNTkRjSWF3S25iV1ZlZ2lzcDFidEZIX1dIMTJjU2ZfRlBuLVpnSnNmT3hzd1MyS1FGRWZWMHllUDBsUTdDMThKV2NjV2RlZUlUQ1c?oc=5",
-      "source": "The Guardian",
-      "published": "Fri, 27 Nov 2026 11:33:00 GMT"
     }
   ]
 }
