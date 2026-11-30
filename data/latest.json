@@ -1,120 +1,129 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T05:37:44.536583+09:00",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T05:36:03.514741+09:00",
   "articles": [
     {
       "region": "미국",
-      "title": "Nvidia is crucial to the economy. An AI wipeout could unleash unexpected consequences - CNN",
-      "title_ko": "엔비디아는 경제에 매우 중요합니다. AI 전멸은 예상치 못한 결과를 초래할 수 있다 - CNN",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52c3JDajhQZ1R2d0RKejhxZDhrZ0QyXzBvWDVNSHFaMzFiV2dGZGZKbjdvZHNUZ3N2U3RGOVV3NHg2bm1CZUpkaEgwUkI4cHlhNmMwa3VDV0liSVluaVZZMnNpbnFRQTNaenc?oc=5",
-      "source": "CNN",
-      "published": "Wed, 25 Nov 2026 10:00:15 GMT"
+      "title": "What a wobbling stock market means for Fed rate hikes - Axios",
+      "title_ko": "What a wobbling stock market means for Fed rate hikes - Axios",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+      "source": "Axios",
+      "published": "Mon, 30 Nov 2026 17:49:30 GMT"
     },
     {
       "region": "미국",
-      "title": "Worse Than the Dot-Com Crash: What an AI Bust Could Mean for the Economy - WSJ",
-      "title_ko": "닷컴 붕괴보다 더 나쁜 것: AI 붕괴가 경제에 미치는 영향 - WSJ",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPblNwWDM3MlF0WmxWbGJCZFR5RDN1R29oOUdmRkFURTZqdTQ5VnpnVUU1bTNWRi0yMGJ6NFRkcnJmb1Mzc2FiZTd2YlJkeXBYQ1RlNDZZNG1GaWFOa3Z1MWJ0c085TDExQTd2VmVZd28zX3FPRllMa29GS2h4ZFdjSmcyemx2Vm1BNE5IbXBBVDY4TldqQTl1bUw5TFVnaERQVjZUX19zV2JnQzFm?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 25 Nov 2026 02:03:23 GMT"
+      "title": "How will Fed rate hikes impact markets? - UBS",
+      "title_ko": "How will Fed rate hikes impact markets? - UBS",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1d4eXdRUnAwRzQ3ZWg0blBPM21qejgzNTZldWxFdGZfVmlGY0ZJcmdCelZJRV91bHUzX0NtUFdWQ3ltb1FWVGpnd3pPSVVDWlJVRk85WXU1ODgyelEtTXlCeldKeXZDdzExdnl3T0lNN0tYcHp2d0JLMHlmcUxJTkJIT1gydjU0UFhzdkVn?oc=5",
+      "source": "UBS",
+      "published": "Mon, 30 Nov 2026 07:28:57 GMT"
     },
     {
       "region": "미국",
-      "title": "Weekly market commentary - BlackRock",
-      "title_ko": "주간 시장 논평 - BlackRock",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWJDTjBBalYwVHVpc0VxV1BwRE1xeUt1RWlLQ1VJdnJQRXNnb3p6MnFNbjRBV0s0TnlldW4wSVIycFRQeVNISWJ3VV9wMWdjX1ZndE1Tc24tNzc0anNYWjl0SVBsRDhSa0dVTWlyVVYxX0w5b2JhTFB0Tm9Vb2FwYVZubTU1SVJlcy0zMEpXOEM4ZlhiSU1QazdVQVlldw?oc=5",
-      "source": "BlackRock",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT"
+      "title": "What Black Friday spending surge says about the state of the U.S. economy - NPR",
+      "title_ko": "What Black Friday spending surge says about the state of the U.S. economy - NPR",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkZSOG9xUkZjQktfeUdaVjZaN1VtdTdwQ2RmSVVoRXBTZEw5cldCLW5aVHg4bks1c3VPeGE5X3ZQVWg1NmtQSExiRVNpNnFGZFhoTnc3ZHRfWWk1WmtfeHhqOS1LN2FMMmJLR1lwcVdnc1ItVWJ5aGpWM1hjVE9zT1dBZHBQejRlalFKcmZtLXhXOHIxZWRFeE82QTBtYnk4bG5tenpIamNVbFdYTEJ3NFFtUW40MEtt?oc=5",
+      "source": "NPR",
+      "published": "Mon, 30 Nov 2026 09:37:58 GMT"
     },
     {
       "region": "미국",
-      "title": "New Inflation Data Brings Worrisome News to President Donald Trump's Economy and the AI-Fueled Stock Market - The Motley Fool",
-      "title_ko": "새로운 인플레이션 데이터는 도널드 트럼프 대통령의 경제와 AI 기반 주식 시장에 걱정스러운 소식을 가져옵니다.",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZUk5MUlGV0lzbjRxYUVPYkZzTzRHTFh0enUtSHRjRlRXM0EzdV9mWGE2MS1sTjZtWDdBNWR2TWZkUVo0OEhKay1PRFN2dTZHT0xYTXJvMy1pTEdac3lFZlZiOW5SVXgyMWZoc1I1WGhaUFZ1RUNla2JjSmJ4Z2xQTUd6cl9DNkZZMVhObFl3YmFiZXJ5LVJ3Zzc3cTZWbjRlQmJUVmw2VmpuazVUd0VWRG53UUVYdXZqcVNPMmNIQ2pCdw?oc=5",
-      "source": "The Motley Fool",
-      "published": "Sat, 28 Nov 2026 09:06:02 GMT"
+      "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear - Bloomberg.com",
+      "title_ko": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear - Bloomberg.com",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3haMHYzRVpOT0xkeWMtT01XZUtSRjRiUjRrQWlVSkNQcXFPZG1pRnMwUjBhTHZEQUljaUlkV2F6d2dFSHhnY3dDemVxaUE4NGh5ZHFGN3ptMUMwV1BTM1JueVcwaFUtTVRFeVkxek12X1N6WEd6YVhucGtkV09OT3Q2Z1R0TUU1dTVnQTlRR2JSQVdWalRZYUdnU3ZLZGJxdmZoWFhOWC1TS2lybS1JUkNiTQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Mon, 30 Nov 2026 15:05:43 GMT"
     },
     {
       "region": "미국",
-      "title": "A Bear Market in AI Stocks Could Be Good News for International ETFs -- For This 1 Big Reason - The Globe and Mail",
-      "title_ko": "AI 주식의 약세장은 국제 ETF에 좋은 소식이 될 수 있습니다 - 이 한 가지 큰 이유 때문에 - The Globe and Mail",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQTkE3bmZsY3ZXb0hzbzdGSGd5cU9FVXZDcVFUZXYySkhRdXRXLXExanpqZjFFUEFvLXpwNlZ6ZF95WlRiaWVlcUt0U0Jzak05WElIRU1YX0NNcFNBaEFTOEdfUlVyZ25YMEQ5cUM4WGh2RjdjSW5uQ3pqaE80YjFBTjlaOW5wNG9RQ0hDcjBKWVlEWTFOR0E2V1oxaGd2M2tVV1ZDWGQ0UnZqQVNrOTUwMGlpeHpRTDNwbUowMVVuSWtPaFJiZFo4bEthVlFmalU1UTVxYlFDcmY1dHR1dDduc2ZMMGV5MEx1R1NwT2JGVEhEZmRRcEMzejVwNUx6NzJrZUkzbWR4TQ?oc=5",
-      "source": "The Globe and Mail",
-      "published": "Sun, 29 Nov 2026 17:07:11 GMT"
+      "title": "US stock market opens higher as tech recovers - BBC",
+      "title_ko": "US stock market opens higher as tech recovers - BBC",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PTy1fSE56eEswZ19hQmdlVkhaWmRfZEVTZE5iR0ZPT3JWazV4akIxREk3dFpLbGdYVVZIRVF2VVhYc1ZmV3lBWFd6Y0txMnA5YnBQeXlDY0Y?oc=5",
+      "source": "BBC",
+      "published": "Mon, 30 Nov 2026 18:00:00 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China's factory activity contracts for a second month in November as economy falters - CNBC",
+      "title_ko": "China's factory activity contracts for a second month in November as economy falters - CNBC",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBITG5HSzZWQ3JoQWRJZGVRRHVBRE5XNTRJbk5YZW1qR0lGZU91UVlORTlBYjYtb2FSUFZ1OHYyM2FBRHNXOVN1R09NN1N3OFBLR3RjblJCWHdweFVJYkJVbndpdHlWdWF6U0h0NmV2bmnSAXZBVV95cUxON0g2NkVDUERYWWh4a1ZtQjRUYjF5OGlfMHlmdGVHVmtLMDhyekJVT2JmbnNObUF2ZVJVMFNOamF6SGlWQjNJNjdkcEtXQm54NVdnV0d0TEVVd3RrVlpHY2lYVi1oMnA1WE5uNHQyYWtRcmdGVkNR?oc=5",
+      "source": "CNBC",
+      "published": "Mon, 30 Nov 2026 01:39:00 GMT"
     },
     {
       "region": "중국",
       "title": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
-      "title_ko": "미국 기업은 중국 가계를 통해 부자가 됐다. 그들은 문을 닫고 있어요. - 비즈니스 인사이더",
-      "translation_ok": true,
+      "title_ko": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
+      "translation_ok": false,
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
       "source": "Business Insider",
       "published": "Sun, 29 Nov 2026 10:33:00 GMT"
     },
     {
       "region": "중국",
-      "title": "China’s factories are growing profits again, but the AI boom is picking the winners - CNBC",
-      "title_ko": "중국 공장은 다시 이익을 늘리고 있지만 AI 붐이 승자를 고르고 있습니다 - CNBC",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JQ0RmSWNUQ3pzR1BOZGJwRUVKOTdiUExRcC16V2dWclhwQ1JKbU8zN3JveDhkek40SktWN2FjSXFyNEtabldSeHN1NFM0bTVDTkxHNWNZVVR0VlhJMGh0b1dNcURqVzg2OHg3UVJDVnBQeUwxa3h6RQ?oc=5",
-      "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 01:38:00 GMT"
+      "title": "China manufacturing contracts as weak domestic spending offsets export demand - AP News",
+      "title_ko": "China manufacturing contracts as weak domestic spending offsets export demand - AP News",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbG1qUEl0NVcwaTdBNy11cHlTdzE5M2Nyemk1NUhkd0lPc0VheHdoZW9XQnJDVzBVWnJGSGwyM2N1b0QzSE1aV3c2S3hMNFdoYTI5WHFzeUlvRmRCbU1kQndfUHpGM3ZBc2ZsdXZKcU9kTUhfQWhTR0Z1b21iNU8ydVVRX0tMQjM3Mkh4aS0zWjVSSTZvc1dibQ?oc=5",
+      "source": "AP News",
+      "published": "Mon, 30 Nov 2026 06:12:00 GMT"
     },
     {
       "region": "중국",
-      "title": "‘Building for the future’: China opens giant airport outside major economic hubs - South China Morning Post",
-      "title_ko": "'미래를 위한 건설': 중국, 주요 경제 허브 외곽에 거대한 공항 개장 - 사우스차이나모닝포스트",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdWhBNHlmQ1NTLWxiRkJzdkRGLVV6XzFuMFZualBBTWVKeXRfaDNXcks2TWxXUENqTmdJblR5Xy1xR1pSX0dHcEVtcGt6c1ZfbUJmZ1MxS2FFaFpfRC1wOUc4WTYwNDJxTXNSUzA4Z1VvdFlNZWlPaWl6bEVxTTFlOHB2ZXRmY2c4V2xEdWwyRG4tMUlxYmk5S1FzdzVHTEFOSGs2bXNsZjF5QWVRWWZrWTRqeTItWUZqRllXVE5XU2p0RlpqUjhZ0gHHAUFVX3lxTFBnQUxQQkdrQUI0ajc5S1JRR1RJYVpRaXd5VTc3ZEJlblhzMi02ZzdsOWNnWS1NYnpDMTR3Rlh6U09zanVKM1FqTHdQZFZmVWNlbUFvTUpRZGNBMjd1UURhQWZWMEdvZkM0ekFwRGxNQnZ1TEpENTdXZFdidWFSZEFzaHpLMk5SYVhzS2lvSWVnbElvLTJJT1d0TjVQYmFPeEtwTlp0N0NGd09RaVRsODE1NWRnZFRld0pzalBUdzlEVXVDU05rLWM?oc=5",
-      "source": "South China Morning Post",
-      "published": "Fri, 27 Nov 2026 11:00:12 GMT"
+      "title": "China's Economy Is One AI Bust Away From Disaster (NYSEARCA:SPY) - Seeking Alpha",
+      "title_ko": "China's Economy Is One AI Bust Away From Disaster (NYSEARCA:SPY) - Seeking Alpha",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNEhVc056ODBZZG9FSjdjYzNyODM1aGszUGZ5NWpEWmZNSUNoVHl5S0RNcEdKak9MTFlVcHRtUE9kWlJhZkFDdmFlZ1B3UHhDdDBPNVI2anhUSWZyTTdDb0ZQQ0dhQkdfTmlJUF91N3lVVjRYSlZpaVVLSUI5Q0ZrLUswMnk4ZHZKTEhHVXQ0a0xuSms?oc=5",
+      "source": "Seeking Alpha",
+      "published": "Mon, 30 Nov 2026 11:29:56 GMT"
     },
     {
       "region": "중국",
-      "title": "Fresh US tariffs spark China protest, but unlikely to derail trade talks - South China Morning Post",
-      "title_ko": "미국의 새로운 관세로 중국의 항의가 촉발됐지만 무역협상이 무산될 가능성은 낮음 - 사우스차이나모닝포스트",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ1pRMzFzbWltX1lVRExqcXFObjFITmJHWVczZEkyRkFkd08taEtmWVVfcnBMNkw1ZV9rRWhRSUJUQmJPTEFEQ29zY2VkQWVtZDcwU2J1TGZ4OFpCYm9aT2hQdmp0WXhYNElQemswdTloRnc5cnJ5LWFVMDYtNmRKbVhFVTRyUDBRTU1pMXRYbzdTRVRNT1l0TnhXbk5fZUVZRUJXZ2JqRWJRSnA1clV6TEhHSlAxMGs5VjIzaGRLMUtyWVlRYU5B0gHHAUFVX3lxTE5fWTdIZHY5WWpDLVMxeFNVY2tiRUtKV2VXS0ZxZFZQWXZicmw3ZDVYT21FeDlWbDMyaW5BdjFaVGdFZzVFeW1ieWJFVnJiSTFCTGlCVzZRUWx4aVBVVXBfMWluOEFDajdvc1NVdlQ3ZzV2NnN3eTltc2t6NUVNMUZ1S1BMeEcyazhHdDJlc1lrTWthU2RBdGNSQWtldEZ5ZWk1Q2ZTdVhOUG5OeU9xM1VsSTUyUWVjZ3BoeG5INTJYMy13UmpEUWM?oc=5",
-      "source": "South China Morning Post",
-      "published": "Thu, 26 Nov 2026 14:57:54 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "Does a crummy economy threaten China’s social contract? - The Economist",
-      "title_ko": "형편없는 경제가 중국의 사회계약을 위협하는가? - 이코노미스트",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkZ6Q3FPbzIwSDBQVnY3SFc0Y0tDSUlXdzNLLXBLMzdwYkZBaXAxYUN1cTRLYjg4THVtVk1od3ZvSFpUNGdwaEs3ZVBkelZDMkJWc3hnR25yRV9nbi1iMkVFWDItNmtXLTViOXRmLThxSG5fZ3VzV1I1VnJIQUlJTU05bE5Cc1UyNF9uN3hlYW50U1NKYUpPTmhmMkw?oc=5",
-      "source": "The Economist",
-      "published": "Mon, 23 Nov 2026 17:54:19 GMT"
+      "title": "China called in its 'national team' to steady stocks. Its economy still needs more help. - Business Insider",
+      "title_ko": "China called in its 'national team' to steady stocks. Its economy still needs more help. - Business Insider",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRVR6M3dvbkhDZGF3ei1BTEVFNFdlN0ZoNUI2ZkE0WUowam9neDdwSlBTUXFJQVpmcGE0ZEJiX0p4TlBZbmlVV1Vkb0U5ajBWTURWZENiaHNzVkdOUzhkTjhmUjJSWnZRY3Q4S3pZY1VITEFyLVhzUHBSNndYRXVfNUVtdHNLTml6WmJNUTN5U29Da3FtMTd6bnN2NVFiS01JZjR2OVAzNjk?oc=5",
+      "source": "Business Insider",
+      "published": "Mon, 30 Nov 2026 08:33:00 GMT"
     },
     {
       "region": "유럽",
-      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
-      "title_ko": "ECB는 인플레이션 전망이 '상당히' 개선되지 않는 한 추가 금리 인상이 필요하다고 판단 - WSJ",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
-      "source": "WSJ",
-      "published": "Sat, 28 Nov 2026 23:22:09 GMT"
+      "title": "ECB chief Lagarde backs measured central bank approach as energy costs keep inflation high - Anadolu Ajansı",
+      "title_ko": "ECB chief Lagarde backs measured central bank approach as energy costs keep inflation high - Anadolu Ajansı",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPU1psaFp6V1JmMC1OVG1GZUV1bXM1bURZbkFCZURfakllUXhUQmtMdjhJbEJYZHlXTzN6eFhCSlhpWlVLZW9lV0ZwTVU1eDJxUm11dlZmUEpQczRUV19uVTJ1LW01Zy16ekFmRElYSkduRE9qY2JacGwyWlpWcGQzdTYxenRmMXd6eFAxZWsyN1YyYkRfZFNLazZJbUVzXzB6b3NfeTlaUEVNVEY4dFdBdlQ1S3ZKVGVDd0R6X0RCUEF6cklIalRoXzhn?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "Mon, 30 Nov 2026 19:29:25 GMT"
     },
     {
       "region": "유럽",
       "title": "Europe Assembles a New Team to Steer Its Economy - The New York Times",
-      "title_ko": "유럽, 경제를 이끌 새로운 팀 구성 - The New York Times",
-      "translation_ok": true,
+      "title_ko": "Europe Assembles a New Team to Steer Its Economy - The New York Times",
+      "translation_ok": false,
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcldadmZ3enZsMDN0X3N2VXJsUnhGSjR6N1VHek1HU0kzdmhFanM2cExXa3lxZ2pvUFhULTlaZFlQQ2c3Nzc2RWtmdVA0SWt6RndQckRRRHg3ZW9iYlBwODdGeHd1OXNGbmwzQ2lxaGh5ZnA2VThsbW5nLUtocnRsaA?oc=5",
       "source": "The New York Times",
       "published": "Thu, 26 Nov 2026 16:29:52 GMT"
     },
     {
       "region": "유럽",
+      "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
+      "title_ko": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’ - WSJ",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 26 Nov 2026 13:25:00 GMT"
+    },
+    {
+      "region": "유럽",
       "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
-      "title_ko": "스페인의 파블로 에르난데스 데 코스가 유럽중앙은행(ECB)을 이끌게 됐다 - CNBC",
-      "translation_ok": true,
+      "title_ko": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
+      "translation_ok": false,
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wbFZhU2RTR2lzYXhWdFpyZmFnSmJ4TW1DYXJiVmJaaE9NVGROMEhEajM2TzNlTjRrbTZFSlpxQ0gxa2FXbk9CV3ZMTTl0SVdOZHNDa3hPMEp2SkRYTzZobGxmOG0wX0tVa3drckwwV29xUUs1bWRIVlhFVXVlQdIBgwFBVV95cUxNYzRrZDU0VWpsdFBpTEt6b1dnd2paU1pSOG5hdTljQi1yZkZBdU5SVTgzeGQxNVFPS3pLUWw0SXUzVEJVSFBzZVZnc09mcEhYbVQ5ZWMzX3NwajRnMERfSTBGR2pkX2s5MzNHdGZXd3VZbTI0MlNieUMwZmd6OEdRSURlTQ?oc=5",
       "source": "CNBC",
       "published": "Thu, 26 Nov 2026 14:20:44 GMT"
@@ -122,20 +131,11 @@
     {
       "region": "유럽",
       "title": "Hernández de Cos, the pragmatic liberal tapped to head the ECB and take on Europe’s upcoming challenges - EL PAÍS English",
-      "title_ko": "실용주의자인 에르난데스 데 코스(Hernández de Cos)가 ECB의 수장으로 임명되어 유럽의 다가오는 도전 과제를 맡게 되었습니다. - EL PAÍS English",
-      "translation_ok": true,
+      "title_ko": "Hernández de Cos, the pragmatic liberal tapped to head the ECB and take on Europe’s upcoming challenges - EL PAÍS English",
+      "translation_ok": false,
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWXQtdU45WHpGV0ozOUNrLVEyWTh0b1JtTnNKZU5aX3JFaFctYVdSY0VoeU1IUmNZOGVITmxieENSS2VPNVpCbkRsZnJaUjhJR1lYd1VRMUVGOEtmSDJyNmNCU0l5bGxPdlBvek9hWjVpd1g4TzFmdmI1Z2oyUjBsNnlBclZDRlIxcGNtTHgtMHFoa0tBVU85VW8tQUNlNmJEbUZRVlB5cVU1bnpYdmdnWmttU245dTJfTjg5bHNJRjIwbnJVcnhBV0hNZjd2dEU4cWswNGJaaExFbzFPOU5CM2RlOC12WkZjOTZqWTMza011MVNjc0JraNIBjAJBVV95cUxQU1NGSUpjMHFQSm11RWZPUEtRanlibzBHdWEyeXJ6MU5vTnBiQmp3TjZFR0pfUll4UVlIeEZkLXpmVno2eEZPbGZQQXBYSDctVXdmQnM2cnpCLUpZRG1xb19UZWVrM0xMd0IxWXh5OWNDbkNfT1VZMFFSSWtGNEhzX2N1VFNBaGROWTlFelZJQlNRYkY4aGdwSGlTQkVucEtYMGpIem5tYlljdnh5WnJ4ZTNnR2RNN3dlc2I4Wk1BSmxmbTY0clFxM0RING96Wkl0aHpHaUJIRXlJeHVldWxHRzhEbEJSbjJuUkxkeXNKRWdqeElndm5pRVZtSGpnMnBaU3BfLTZOeV9URnpp?oc=5",
       "source": "EL PAÍS English",
       "published": "Fri, 27 Nov 2026 10:13:19 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Spanish economist to become new European Central Bank chief - Al Jazeera",
-      "title_ko": "유럽중앙은행 새 총재에 스페인 경제학자 선임 - 알자지라",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpudUw3QkoyTGVqN3hoN3lmcFR3bDNGMFpxSzVsd3JrajNuTHp5dVg3WWVieklUeG1RdlNPbnVCeFVQZEZmeTItU0h2ZDAzRlAxSVdNTUs0TGNybExrVVc3Z2ZneXV1TFp0SHRLS294VWZiQzBMdVdidzY3MUZSMVRrVW5oUDl1ZVI3Tm84RWZZYl8xNVhRMGhrZmNVaS1rbHpB0gGoAUFVX3lxTE55RDFtNjlya2haWHhybjRodGJGcUFJR2tpOFVGc2FqRnJEMGotRXEtdVh0TnNWLVVUcVBiNk10X1pPR2ZnOHY4blYtR05SYWs0WXhNYWdGSjVLNTM4SXlSOURrWXJCajNLaUljYWtwMFNZUzZqb2pPQkZ2QUZtM3FCeVdyYkZ3YnZPYVJ2d3RSSFV4WnZQUmM2Zlo2cS12ZWhEbEJqcTczVw?oc=5",
-      "source": "Al Jazeera",
-      "published": "Thu, 26 Nov 2026 18:04:02 GMT"
     }
   ]
 }
