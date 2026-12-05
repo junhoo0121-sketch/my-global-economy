@@ -1,15 +1,24 @@
 {
-  "date": "2026-12-05",
-  "updated_at": "2026-12-05T05:40:03.794397+09:00",
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T05:38:53.236546+09:00",
   "articles": [
     {
       "region": "미국",
-      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
-      "title_ko": "세계 경제는 AI로 인한 시장 붕괴와 중동 전쟁의 여파로 위협에 직면해 있다고 OECD는 경고했다 - The Guardian",
+      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market - The Motley Fool",
+      "title_ko": "Fidelity Research에 따르면 2027년이 주식 시장에 좋은 해가 될 수 있는 3가지 이유 - The Motley Fool",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
-      "source": "The Guardian",
-      "published": "Fri, 04 Dec 2026 19:14:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdi1kNG5HZTBZbzQ0RWNKak03QmozSU9WTVpZck1fN3E4SWdGejQtbEdvS1NBYUpaczFBTUw5SGk3UHdUVTBacU5KY3k1V0hBbEtqTjY4dlctRGhkRGxMV280c3BCYUo3X2JGSGlMT3U2YzF3VE9MenJUcTZTUzViOE1DNHh2d0wyU3RnY2NacXZ0VWJwc1lBd1BfVlVTUVFQOGJuR0pKMTBBNDNSWTZWQi1uRVFDRlNMaU11OFVwWTdjZU13SkE?oc=5",
+      "source": "The Motley Fool",
+      "published": "Sat, 05 Dec 2026 16:45:02 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
+      "title_ko": "미국 주식시장이 왜 그렇게 변동성이 커졌는가? - 모닝스타",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+      "source": "Morningstar",
+      "published": "Thu, 03 Dec 2026 11:00:00 GMT"
     },
     {
       "region": "미국",
@@ -18,16 +27,7 @@
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
       "source": "Axios",
-      "published": "Fri, 04 Dec 2026 13:45:30 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "US suffers surprise job losses in November, but labor market not unraveling - Reuters",
-      "title_ko": "미국, 11월 갑작스런 일자리 감소에도 불구하고 노동시장은 풀리지 않음 - Reuters",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
-      "source": "Reuters",
-      "published": "Fri, 04 Dec 2026 19:37:03 GMT"
+      "published": "Fri, 04 Dec 2026 16:12:46 GMT"
     },
     {
       "region": "미국",
@@ -41,7 +41,7 @@
     {
       "region": "미국",
       "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
-      "title_ko": "엔비디아의 움직임에 미국 주식이 흔들리는 동안 비트코인은 급락했습니다. - PBS",
+      "title_ko": "엔비디아의 움직임으로 미국 주식이 흔들리는 동안 비트코인은 급락했습니다 - PBS",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSnRfUS1PSVBEWW94U3BQNk0zNF84UnZnMHhVRlF2TEtLQ3dOaWhETG01Smh2MlRkR244NzNvQXlGWXR4Y1VwTVJSeWJIVWhMMVI5bDFUMVYycTFKa2VCalU0dllHSG1OZFZsWVJyQ0NzYlMwV1E4OGs0N0txVEhrR1ptS1RkalVaZDJBNHVhZHRuVUNVQU9qZFZiR0lwU1RzWlBKbXVlSjhEWVkzSk440gG0AUFVX3lxTE9iZ0Q5dVZrNDJRU1NOVWNhRGpsOVlIeDVidlpEYlJ6OWZNREJHamlvNmNsR2FsNFBQNEl0bUl5UlNyMG5NbUJUUW5fckh1WDRYU3A0dUl0dzMtOHoza3B3bThhelBobV9hWEpuU29oRkFFNUZIZ1dfOExhR2VYdGd6Z3YtcG1KQnVXRU42VzgwY3RTZUE1STFiU29sRy1GMHZxclNad2k5NGF4RlZZWnExZ2JoMA?oc=5",
       "source": "PBS",
@@ -76,15 +76,6 @@
     },
     {
       "region": "중국",
-      "title": "Data suggests ‘China Shock 2.0’ narrative overblown: Chinese scholar - South China Morning Post",
-      "title_ko": "데이터에 따르면 '차이나 쇼크 2.0' 서술이 과장됐다: 중국 학자 - 사우스차이나모닝포스트",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSHZMdDhhczVxbHB1ZlpISUZXMzNBdWRqRlZzSkYxWDhURzdfZExzb1VRVVF0cV9UeXFxWXl5djV2TmJUcFhGZWlwdGpBRHNneHNUdEtFSUFQNWU2aVlLWnFNcllCS2pHTU01RFFLZndaQmlmX1BqZmNHNlk1bUxFX040Yk1vcFhqa20zc3h1SWdZMXVuQlNackFfYVRvNFVNV0psLWV1YTBsS3VPaUFnOVByVS0yVnpNdE9OLUFrSC1BZUts0gHEAUFVX3lxTE5iVjZ3OEZBbVBjNU1ZSm53WlJPMWpMU2V5TlVJemIxeEZIbFZNcDgwazRFdGd0Qmo0My1mdWhSVFMxOEdGZGJFMDFoSlpsdXJXNG5xQzlYU1hPN0ZGdEtLTkJtYS1GaUxpa084RzJra3ZMSnd3T1JjQW1BZVJvby1JRHJCUkdPazRyUFRoYU1NQ3NLTkZkSjdFOHdPNklvbWFmSkM5NjRHMVh1WU1mT0tqTEM3S29xU19KeHMxZUR3cHhHRjg?oc=5",
-      "source": "South China Morning Post",
-      "published": "Wed, 02 Dec 2026 06:05:57 GMT"
-    },
-    {
-      "region": "중국",
       "title": "Global economic leaders express confidence in Chinese economy: official - CGTN",
       "title_ko": "세계 경제 지도자들은 중국 경제에 대한 자신감을 표현합니다: 공식 - CGTN",
       "translation_ok": true,
@@ -93,9 +84,18 @@
       "published": "Thu, 03 Dec 2026 12:31:58 GMT"
     },
     {
+      "region": "중국",
+      "title": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
+      "title_ko": "미국 기업은 중국 가계를 통해 부자가 됐다. 그들은 문을 닫고 있어요. - 비즈니스 인사이더",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
+      "source": "Business Insider",
+      "published": "Sun, 29 Nov 2026 10:33:00 GMT"
+    },
+    {
       "region": "유럽",
       "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament - European Central Bank",
-      "title_ko": "유럽의회 경제통화위원회 청문회 - 유럽중앙은행",
+      "title_ko": "유럽의회 경제 및 통화 문제 위원회 청문회 - 유럽중앙은행",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBHOWZWSW9aazZQZ29IWWpldkxBRlBfbDZRWWJKWE11R1dxMWZDVEFzaWRMdWZFUlVXNi1XNDlCeDh6R2pSVHdTbDhiMUw2Y0xSSnplUHlJdXNPczZldmlLSEJvanNQUmVjOW9RajBXdkZMWmdQYU91a1I2UkJBYzlsSDZhNWdvb0E?oc=5",
       "source": "European Central Bank",
@@ -103,21 +103,30 @@
     },
     {
       "region": "유럽",
-      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - Los Angeles Times",
-      "title_ko": "세계경제포럼(World Economic Forum)은 내년에 유럽중앙은행(ECB)을 떠난 후 라가르드에게 최고 자리를 제안했습니다 - Los Angeles Times",
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum - Al Jazeera",
+      "title_ko": "퇴임하는 ECB 총재 라가르드, 세계경제포럼 의장으로 선출 - 알자지라",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONWxEby0wUUNFNXJqS24wOVIzcFlEX2E3dHVpTWI1ODh0UmVjdWI0WklrX0VaNjRubEZWU3dtQ0ItOEtjNzQyNU5rbHBuLTNlLUlLcEp5MGczZUtHWTQyMjY2Y1o4a1ZiSzJGQmowMFd4NVMzalVHaUhxOFBIeTlVRmdMd1Q3cnF3MmRJX2NqeFIwVzFyVERxY1RaZTFLcXEzLW1OS2tmd0tEWTFFVzlCdkZLZGNSOXlCblBDWUNQSmowOTNqWjFKenR5NnNkajRTcjV1VnhLY2tIdmE5VThsRWJ2eHQ?oc=5",
-      "source": "Los Angeles Times",
-      "published": "Fri, 04 Dec 2026 18:12:57 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFpSzNxYy1SVGR0MVREZEl4aUlrZzJWMnpyMVNmbTNWMEVuc1lHamVtcmJEdWtuRmp5UndnOGtsMmV1bjk0RFUtVFJrU19vZDAxcUdaOEg2SHdHaVBJZWVoQ1FmTGhSbU9lX3dtZ1VDdG5aTGpiWWxPZUloSzNuRV9SV0twSDd5OVdCZE1kUWhnRTBWbDBZa1hyb2xaUUVYZEN2d25hNk5ENUJHMVYw0gG0AUFVX3lxTE5sNEUySWNoT3pvbWFqd3ZKcEs3aU1WZlB6ZXJ1VnAtUEdBQUI5UFVDOWtkWlZ6QzhnODZnUVhtZ2Rkc0pzSkhkc3RrdldDbDZnUnlzSm4wUEZCdVl0VjVsbEoyRUlhYUE0VUtud2ZoMUUzWnRmQVJ6UTVSeGg4a20wUnB0VXljb3RIREJ0TjhwSUlHa0ZxNGp0QV8xYmZSSzBOMTJZZlJ2a09MY1Y4dU8tMVZiVg?oc=5",
+      "source": "Al Jazeera",
+      "published": "Fri, 04 Dec 2026 20:23:19 GMT"
     },
     {
       "region": "유럽",
-      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - The Independent",
-      "title_ko": "세계경제포럼(World Economic Forum)은 내년 유럽중앙은행(ECB)을 떠난 후 라가르드에게 최고 자리를 제안했습니다.",
+      "title": "Christine Lagarde picked to head World Economic Forum, host of Davos summit - Reuters",
+      "title_ko": "크리스틴 라가르드, 다보스 정상회의 주최국인 세계경제포럼 의장으로 선출 - 로이터",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcmEtdnZfRnFLNFRETHVvc2Vmd2Y5Q0VjZ0RNNUFHT1U0Z0FUUjNBMWItX0lmS3poZzdkOTlXb09mWERIRnlrZnZZQWRzcXFqcjhFSzg5N21nLUUxNVdLS1A2dWdfemMyNjlFMDZSdWd5WlZtM3lack1ncTVqS1FmQThEckhVWHQtRDg0RGRtSmxaMmd3Y0lvbW5EVFVtZGQzdURWWlNSeDU5cS1LSklIQjd4Zm1HblFVRWs5SDFrVDJtc2Q0ODJpNm4wV1U5enhaVjJLekxWSmNIUQ?oc=5",
-      "source": "The Independent",
-      "published": "Fri, 04 Dec 2026 17:49:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5",
+      "source": "Reuters",
+      "published": "Fri, 04 Dec 2026 19:07:44 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - ABC News - Breaking News, Latest News and Videos",
+      "title_ko": "세계경제포럼(World Economic Forum)은 내년에 유럽중앙은행(ECB)을 떠난 후 라가르드에게 최고 직책을 제안했습니다. - ABC 뉴스 - 속보, 최신 뉴스 및 비디오",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZ0SDg4WU5jcDRFWjB6NVZjRmowWVlVOXpkYVZYbDJHalFWeFk4LWZMMGU1aVdnZmY3OURoemJiR21yVmNyajVyS2dZN1BUa2JGNzdxV2FlOFFrdWhvUU5oNnN5aW9lMzVMLXVaYi1oUUliSmRwZjFvUHFvdDYySFVIYzhwSzJqQS16SGhQb3ZMaFlld0t5cUYwZ0VsUjDSAaQBQVVfeXFMTVpiNkUzbDV6ams5NmswNVJZbnM2NGFEUUx1dTNiSm5nM2JCekxfV3gtTXRJZDFMTmR6eUI1dElDUUphQUhDTUtOcTluVVlFdjc3VjM4ZmZ5cU9fcTNRdmt1NHF5ZnNFSTlqVWdTY1d0LWhEaG1RSk1fTWhlMnJOMF9SajVvVUpxWlRXVnBEbTFCQjdzRTRJTUlCZUd4UkVpV25odlU?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Fri, 04 Dec 2026 19:00:17 GMT"
     },
     {
       "region": "유럽",
@@ -127,15 +136,6 @@
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalhsTEhZSkNMdmE1Z0VlWklNeVlDcng4cHoyUVNxdlhXeE13U0JadWJXeXZLa1VLUHZEM3h1QWdvYkFVZmJKbFBQUkZjVGJ1T3dzczJUOW0xNW5EYkJhY1c4ZmdIUERKY19XcEl4TVVvMkdta3NnZFVyaEZOTVFZbTBaTE9KZlBnclE?oc=5",
       "source": "European Central Bank",
       "published": "Wed, 02 Dec 2026 08:41:36 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "ECB Highlights How Household Savings and Financial Literacy Can Power Europe’s Economy - FF News",
-      "title_ko": "ECB, 가계 저축과 금융 지식이 유럽 경제에 어떻게 영향을 미칠 수 있는지 강조 - FF News",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ2dyaDU5MlRoRW8tYWVKb2pVaEVLcHRxSmREYzZNYnlKZmpGVWJZN2MyRExWR19WUm9WdEQwN3c3YmY4YV90X2F6REw1djhkR3RzQUhzc1EteklwdlhBVEVOYnQ0WktHX1Y4R1ozQ0o2M29fTTRULVZhWXlwMElrZ3oyU21fSjlfb1Nj?oc=5",
-      "source": "FF News",
-      "published": "Wed, 02 Dec 2026 15:29:41 GMT"
     }
   ]
 }
