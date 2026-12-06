@@ -1,33 +1,15 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T05:38:53.236546+09:00",
+  "date": "2026-12-07",
+  "updated_at": "2026-12-07T05:38:10.266863+09:00",
   "articles": [
     {
       "region": "미국",
-      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market - The Motley Fool",
-      "title_ko": "Fidelity Research에 따르면 2027년이 주식 시장에 좋은 해가 될 수 있는 3가지 이유 - The Motley Fool",
+      "title": "Statistically, President Donald Trump's Tariffs Are Failing the U.S. Economy and Stock Market - The Motley Fool",
+      "title_ko": "통계적으로, 도널드 트럼프 대통령의 관세는 미국 경제와 주식 시장에 실패하고 있습니다 - The Motley Fool",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdi1kNG5HZTBZbzQ0RWNKak03QmozSU9WTVpZck1fN3E4SWdGejQtbEdvS1NBYUpaczFBTUw5SGk3UHdUVTBacU5KY3k1V0hBbEtqTjY4dlctRGhkRGxMV280c3BCYUo3X2JGSGlMT3U2YzF3VE9MenJUcTZTUzViOE1DNHh2d0wyU3RnY2NacXZ0VWJwc1lBd1BfVlVTUVFQOGJuR0pKMTBBNDNSWTZWQi1uRVFDRlNMaU11OFVwWTdjZU13SkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNU3hRaXhuNDZwSVF5U0ExUVZ3MkgwaUI0OUczd1BwVmJaRl82WXdfUlByY2RQcjZjTF9XcEcxejFaamxpSHEwZmF3RHFpUEVjQlBjX3VfbHZycy1VUUY2LUdZLXl2NlhSRjNQMWMtWERaVTJCaHEzNGp3M2lPOHA5bEhNRnJWdHBLd255SWFMS2xpZUdSZHUxaHlmaTNoSm5GOTIxM3phVzdnNkJiY2VJM0ZjZGRIcDdZWU4tbEZ6bVI1MV9EQXN0Z2lMTQ?oc=5",
       "source": "The Motley Fool",
-      "published": "Sat, 05 Dec 2026 16:45:02 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
-      "title_ko": "미국 주식시장이 왜 그렇게 변동성이 커졌는가? - 모닝스타",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-      "source": "Morningstar",
-      "published": "Thu, 03 Dec 2026 11:00:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "The Buffett indicator is flashing a massive warning - Axios",
-      "title_ko": "버핏 지표가 대규모 경고를 깜박이고 있다 - Axios",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
-      "source": "Axios",
-      "published": "Fri, 04 Dec 2026 16:12:46 GMT"
+      "published": "Sun, 06 Dec 2026 09:06:02 GMT"
     },
     {
       "region": "미국",
@@ -40,6 +22,15 @@
     },
     {
       "region": "미국",
+      "title": "The Buffett indicator is flashing a massive warning - Axios",
+      "title_ko": "버핏 지표가 대규모 경고를 깜박이고 있다 - Axios",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TQWo5NW5uOFFnRXowVGF3TmxlRGIyZnN5NFc0Tl90SjZoc2JLbV9iVXpGcHloMGVUQVlQNVptMEhmeDNnWXgxSkQ5VUtwZzh5RlY3VWRYZ0p5alJHcmRRdENydG1jUHg4TXdFbm9nYzc?oc=5",
+      "source": "Axios",
+      "published": "Fri, 04 Dec 2026 16:12:46 GMT"
+    },
+    {
+      "region": "미국",
       "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves - PBS",
       "title_ko": "엔비디아의 움직임으로 미국 주식이 흔들리는 동안 비트코인은 급락했습니다 - PBS",
       "translation_ok": true,
@@ -48,12 +39,30 @@
       "published": "Thu, 03 Dec 2026 17:04:53 GMT"
     },
     {
+      "region": "미국",
+      "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
+      "title_ko": "세계 경제는 AI로 인한 시장 붕괴와 중동 전쟁의 여파로 위협에 직면해 있다고 OECD는 경고했다 - The Guardian",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+      "source": "The Guardian",
+      "published": "Fri, 04 Dec 2026 19:14:00 GMT"
+    },
+    {
       "region": "중국",
-      "title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure - Bloomberg.com",
-      "title_ko": "중국, 미국의 기술 압박 속에서 2027년 경제 계획 수립 예정 - Bloomberg.com",
+      "title": "China’s data centres are turning into money spinners as AI is exported overseas - South China Morning Post",
+      "title_ko": "AI가 해외로 수출되면서 중국의 데이터센터가 돈벌이로 변하고 있다 - 사우스차이나모닝포스트",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOVBfaHlkOWU3c1ZteXJ2dTd1OWZYeXVmdzFFNVdOLXJGV29hQmpRTE4wRUVLb1dZSTc4VEF0TWk1blNlalBBWVNZMjlkRzhDWUFGMFY0QmRLWXgxX2VPYkNJZ1ZodFhncVZWNDNiVXlaZXZYQThuV1pOaXBWbDRzLWJBUjBiMmp2NERkejh0OEtpQl9Oemdxc21FaXJSU2pvSk0yc09oajNrLWpnc3hIV01EZFNfVDd3UHZ1b21KWlFmMmt2VEFzQ3cyQkQwcWpKNWdF0gHTAUFVX3lxTE5Fa08tbW03blp4Ty1hWE9PcDVIbnU1aFluSURnTU1UeU53YmNSTlA4Z3ZWRkZHSE9CWTI5NnFGQXRBcnZvcEtCY2s1OGwyMkdabVdPTERjdlpyMGxYcTFDeFQ1LXpXWTRZc2MyVktZV1MyWEc4TmRRZTVnVHBpbExsbFJPSFdDWmhJZVlTZlNyUlcxM08wdHFLa0xyZ01EVW5rX2ViMnV2bVBzVWdyNEpKYURvQVFfbTFNUjFxRHVVR0pLQmlPdWt4MzA2TWs0UWozNFk?oc=5",
+      "source": "South China Morning Post",
+      "published": "Sun, 06 Dec 2026 07:00:10 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China Set to Map Out 2027 Economic Plans Under US Tech Pressure - Bloomberg",
+      "title_ko": "중국, 미국의 기술 압박 속에서 2027년 경제 계획 수립 예정 - Bloomberg",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1R2RUdMM1ZkT19nRWlucnBKZFJfdF83bE5KOEVpSmpFSGl0d3l1aVlCS3kzUmxkeWdDVTllRWJINlg1bU9NRkVJRW04dlVtN0Z4Zm1wVlFvakptTGVjeHVKTlFKbXh4ZGhqZ2lkbjFPTVBIWTBFd0NDbUJQMlVpRnpBQ2M3X3VxYU95ejlfLWpEdkMzUVk2b19YQzlRS2o0R1NDamhycXNkZHdtb2pfTDJnZzE?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "published": "Fri, 04 Dec 2026 05:37:00 GMT"
     },
     {
@@ -63,43 +72,34 @@
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
       "source": "Reuters",
-      "published": "Thu, 03 Dec 2026 17:27:00 GMT"
+      "published": "Thu, 03 Dec 2026 17:30:22 GMT"
     },
     {
       "region": "중국",
-      "title": "Nissan Boss Says Economy In China Is Tanking, But The Company Isn't Pulling Out - Motor1.com",
-      "title_ko": "닛산 사장, 중국 경제가 위축되고 있지만 회사는 철수하지 않는다고 말했다 - Motor1.com",
+      "title": "Can China’s smaller airports survive challenge from railways and highways? - South China Morning Post",
+      "title_ko": "중국의 소규모 공항이 철도와 고속도로의 도전에서 살아남을 수 있을까요? - 사우스차이나모닝포스트",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ja3RfZEdTZXNFQVpKRG00NkRFR2RKeTZuSWQ1YkY0OVBGVE9SMzNSQVZCLWhseWtJNk8tRjZXVElfMUQ0REhCZjktVlhoVE4xelQzVTJER3RzcmVqYkVLRXUzbzVRalJDY2g4VTJReGwxeHBsSktNeEJfd3VMTFE?oc=5",
-      "source": "Motor1.com",
-      "published": "Thu, 03 Dec 2026 07:58:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUTJpRVRyZ0MtaFBHSE9HVzhrZ1BwMVhGajFCSTZlWjlyUDc1YXFQYmRXcW8zOUNHTllrVlp6OFJxT0cza2c3S1ppVXdsRDdpWmVjMm5UVi0xTFc1WC1yWUxON2g3SWhNOHZkQWdodlo5aGMtYU9LYzFyQnM5Z3dld3phWXhvQU4yeFJTbElCYktoTE1Jb0FYRzZvUFByaVNtMHlpdVZRbzNHb3J2S2pLT3FpVzZlM2RQczl0VWJKZ1h2dHFWOWZDaGllbDBXYzZYTlQwQkd30gHWAUFVX3lxTE9VZ3JEek9iWEtKdGU2TmdWM0pkdzA1RkxwRHR3R0M0UzNYUjN2TGJ4U08yc18xeDNzdXZXeldGeHBXM0ExanlmMXV6VW5BMXFyTlNsQjRHLVotT3Zhdkx5eDFsTlR5aXVGM0Fab1VYZnhoZ2doX3d6dkFMUEdzWmwtR3plUlVqRlRhV3JmRDlISHg3bmdBWUFXbTdIRlFQb01kc0tRdm9sUGFpMHY2TDZTNXFIbzRhTWxmTjNCVjhZN0R4OHRMTlRJTmhPb2J6ekxwRmNNZEE?oc=5",
+      "source": "South China Morning Post",
+      "published": "Sun, 06 Dec 2026 10:00:15 GMT"
     },
     {
       "region": "중국",
-      "title": "Global economic leaders express confidence in Chinese economy: official - CGTN",
-      "title_ko": "세계 경제 지도자들은 중국 경제에 대한 자신감을 표현합니다: 공식 - CGTN",
+      "title": "Why are young couples in China saying no to extravagant traditional weddings? - South China Morning Post",
+      "title_ko": "중국의 젊은 커플들이 화려한 전통 결혼식을 거부하는 이유는 무엇일까? - 사우스차이나모닝포스트",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjRWa0RYQmE4enA0RGNCN1hQMnEwRHB5aTBiZlpEYUNzZkdhNVVGSEEwQ2puRVk5NkVTMVVLMlRSWklMU3ZlNVpTemVEcWwzWjJnWUVzV1B6Wk02WXdiSFhYNGR3T3JMU0I2ZGlkTERCWVhxZkN2UDBhSFBvTlU2UDNwY05oOHVwTGZoeVdSd1U5SE9hMzg5WTBZUlFvWmIyYndCRmliU1hXVjRKaDZvTFJfUVJtNFZVVGc?oc=5",
-      "source": "CGTN",
-      "published": "Thu, 03 Dec 2026 12:31:58 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "American companies got rich off Chinese households. They're shutting the doors. - Business Insider",
-      "title_ko": "미국 기업은 중국 가계를 통해 부자가 됐다. 그들은 문을 닫고 있어요. - 비즈니스 인사이더",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUVRST1RTUGd5ekM3SWV2X1NLY0EySEVRODc3RnMybjV6Sng1VFBtOU5FODZCZWlxMG9jdlpxSlRVYXpfRllZQXFKQXhZNlNBX09qRUFyaC1VTWlQZkpIY1Q1c1lVQl9BNHFlbmRaQUhmbXpmeEdjeWs3VWNBcS14RUVZcGQ5XzZSYzVtTWgwdXVmVnJXdHEzeUdOaUlGNndGbGllQ2s2MA?oc=5",
-      "source": "Business Insider",
-      "published": "Sun, 29 Nov 2026 10:33:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY1lDSzlpNXFYNEhBTG1pN1MzMFZwODdVYWhUek1fTV9YcGxCNmRuVFlzRGhFNkxIaVoxbVFBUkVsSE5wWmNONVN3dmNzU2JqVTRGQ2xNNFNleUJMdEpPWWNVTzNfRE5vc2xCMWdocnUzSUhNTHBXUVN1MEZaMVc4OVNkeG1vZ0RqcGRUQUdBLTU2a1BqcEVzckxZcEhheGxqNTVsR18zSG9vaEFSZVAxd0paXzRjMUFXWnViZE4za0U4OE9VX3dScGNoQ2RDT1HSAc8BQVVfeXFMTTlmQ0V6cmVyQk80ZGNmeE1xb0ZuOV9mSkxPSklOV1hvdWRaWGRYZDBuaUI2cWJxaWZkVVZzS1dyeUVNdmdES2tlR28tQ1dZTm1RUzFkYzJOeDJYLVRqVGZjZlBuVE1FcjVjWmhlbWZzTlgxMy16TGhQdWVGbzhmTTFVWEtvbERHU2dUNEUtc3lBSUk2R2tLdEJCVU9HOVM0MHo4aDRtT3ROTFN6Uk1aVGNTT2FmcnRZMFRBcmNkanNiMkF0T2hWazNlR19XZmRv?oc=5",
+      "source": "South China Morning Post",
+      "published": "Fri, 04 Dec 2026 22:00:13 GMT"
     },
     {
       "region": "유럽",
-      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament - European Central Bank",
-      "title_ko": "유럽의회 경제 및 통화 문제 위원회 청문회 - 유럽중앙은행",
+      "title": "Why financial literacy matters for Europe’s future - European Central Bank",
+      "title_ko": "유럽의 미래에 금융 이해력이 중요한 이유 - 유럽중앙은행",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBHOWZWSW9aazZQZ29IWWpldkxBRlBfbDZRWWJKWE11R1dxMWZDVEFzaWRMdWZFUlVXNi1XNDlCeDh6R2pSVHdTbDhiMUw2Y0xSSnplUHlJdXNPczZldmlLSEJvanNQUmVjOW9RajBXdkZMWmdQYU91a1I2UkJBYzlsSDZhNWdvb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalhsTEhZSkNMdmE1Z0VlWklNeVlDcng4cHoyUVNxdlhXeE13U0JadWJXeXZLa1VLUHZEM3h1QWdvYkFVZmJKbFBQUkZjVGJ1T3dzczJUOW0xNW5EYkJhY1c4ZmdIUERKY19XcEl4TVVvMkdta3NnZFVyaEZOTVFZbTBaTE9KZlBnclE?oc=5",
       "source": "European Central Bank",
-      "published": "Mon, 30 Nov 2026 14:30:12 GMT"
+      "published": "Wed, 02 Dec 2026 08:41:36 GMT"
     },
     {
       "region": "유럽",
@@ -113,7 +113,7 @@
     {
       "region": "유럽",
       "title": "Christine Lagarde picked to head World Economic Forum, host of Davos summit - Reuters",
-      "title_ko": "크리스틴 라가르드, 다보스 정상회의 주최국인 세계경제포럼 의장으로 선출 - 로이터",
+      "title_ko": "크리스틴 라가르드, 다보스 정상회의 주최국인 세계경제포럼 의장으로 선출 - 로이터 통신",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5",
       "source": "Reuters",
@@ -122,7 +122,7 @@
     {
       "region": "유럽",
       "title": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - ABC News - Breaking News, Latest News and Videos",
-      "title_ko": "세계경제포럼(World Economic Forum)은 내년에 유럽중앙은행(ECB)을 떠난 후 라가르드에게 최고 직책을 제안했습니다. - ABC 뉴스 - 속보, 최신 뉴스 및 비디오",
+      "title_ko": "세계경제포럼(World Economic Forum)은 내년에 유럽중앙은행(ECB)을 떠난 후 라가르드에게 최고 자리를 제안했습니다. - ABC 뉴스 - 속보, 최신 뉴스 및 비디오",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORzZ0SDg4WU5jcDRFWjB6NVZjRmowWVlVOXpkYVZYbDJHalFWeFk4LWZMMGU1aVdnZmY3OURoemJiR21yVmNyajVyS2dZN1BUa2JGNzdxV2FlOFFrdWhvUU5oNnN5aW9lMzVMLXVaYi1oUUliSmRwZjFvUHFvdDYySFVIYzhwSzJqQS16SGhQb3ZMaFlld0t5cUYwZ0VsUjDSAaQBQVVfeXFMTVpiNkUzbDV6ams5NmswNVJZbnM2NGFEUUx1dTNiSm5nM2JCekxfV3gtTXRJZDFMTmR6eUI1dElDUUphQUhDTUtOcTluVVlFdjc3VjM4ZmZ5cU9fcTNRdmt1NHF5ZnNFSTlqVWdTY1d0LWhEaG1RSk1fTWhlMnJOMF9SajVvVUpxWlRXVnBEbTFCQjdzRTRJTUlCZUd4UkVpV25odlU?oc=5",
       "source": "ABC News - Breaking News, Latest News and Videos",
@@ -130,12 +130,12 @@
     },
     {
       "region": "유럽",
-      "title": "Why financial literacy matters for Europe’s future - European Central Bank",
-      "title_ko": "유럽의 미래에 금융 이해력이 중요한 이유 - 유럽중앙은행",
+      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament - European Central Bank",
+      "title_ko": "유럽의회 경제통화위원회 청문회 - 유럽중앙은행",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNalhsTEhZSkNMdmE1Z0VlWklNeVlDcng4cHoyUVNxdlhXeE13U0JadWJXeXZLa1VLUHZEM3h1QWdvYkFVZmJKbFBQUkZjVGJ1T3dzczJUOW0xNW5EYkJhY1c4ZmdIUERKY19XcEl4TVVvMkdta3NnZFVyaEZOTVFZbTBaTE9KZlBnclE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBHOWZWSW9aazZQZ29IWWpldkxBRlBfbDZRWWJKWE11R1dxMWZDVEFzaWRMdWZFUlVXNi1XNDlCeDh6R2pSVHdTbDhiMUw2Y0xSSnplUHlJdXNPczZldmlLSEJvanNQUmVjOW9RajBXdkZMWmdQYU91a1I2UkJBYzlsSDZhNWdvb0E?oc=5",
       "source": "European Central Bank",
-      "published": "Wed, 02 Dec 2026 08:41:36 GMT"
+      "published": "Mon, 30 Nov 2026 14:30:12 GMT"
     }
   ]
 }
