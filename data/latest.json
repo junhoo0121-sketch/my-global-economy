@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "updated_at": "2026-12-11T05:58:54.311441+09:00",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T05:56:44.329419+09:00",
   "articles": [
     {
       "region": "미국",
@@ -13,6 +13,24 @@
     },
     {
       "region": "미국",
+      "title": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
+      "title_ko": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3Y0d0F5YTlNMURkOGxiM1pHZmFvMlRWWm9pX1lXNHAyaUVvWlYzREs5NlV0MFFoUkwySDYwQWpDdjZ3bjVOSlJmeW9WR2FVM3YyVG1yZXdqbGJpXzJxTmxPRnQ2MXRBLVBLdUNHQkJ0aXMtWE10R3FnbHlrXzFFLVZ4TUhRM3I0c2w1SVlpOWV0TGJMajB0aU1wekRwc19jM0dVS1k0XzJLcGVo?oc=5",
+      "source": "Barron's",
+      "published": "Fri, 11 Dec 2026 19:57:00 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
+      "title_ko": "Bank stocks are crashing. 8 of America's biggest banks are now in a bear market. - Yahoo Finance",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdXlLTWJndFVSVm1UMTl5em1LeEpxQ0dpZWFSeFVqcVI2SlJFYUJ5bmR6b0FmSGNucURuWnExRDg4MnpRQXdQcnNwa3BXV05nOW5qaXRXamZWVVdOc1JRdzVNWWtUdTlEcUdfZ2lhUUh3VGZLQnpfMXQ3MXIzLXoyVWNNTGZBbGdadVBVUWh1R3BkUDRJTWYwSkNkRlNfVVRfLU92bXBObVhRQkhDcGoxb1FXOHliTFdLcEVKRTF5Y3MyQnBBV2c4b1Y0ajZNVG8?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Fri, 11 Dec 2026 13:26:53 GMT"
+    },
+    {
+      "region": "미국",
       "title": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
       "title_ko": "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
       "translation_ok": false,
@@ -22,48 +40,21 @@
     },
     {
       "region": "미국",
-      "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-      "title_ko": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
+      "title": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
+      "title_ko": "U.S. Stocks Tumble on Fears Fed Might Break Bull Market - WSJ",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
-      "source": "Forbes",
-      "published": "Thu, 10 Dec 2026 12:30:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-      "title_ko": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-      "source": "Reuters",
-      "published": "Thu, 10 Dec 2026 01:16:36 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy - Yahoo Finance",
-      "title_ko": "Trump Says the Fed Is Doing “Everything Possible to Kill” the Economy - Yahoo Finance",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxkc2pOeG1Ea1ROTWhuQWlHUndSaVJBa1FmWkU3Q0F2REQtbHZ1a09DNFJocWExUk5ydkd2N0U3QV9oMC1yUXE4eUt4eXRCTTdRckpkMlphRmx4QWQ2akFyQ2FKZzctZk93LV9HWldLTDF5QU50SHJRU05qT0xxN2dDcFhmOUtONjVzNkllMy1LVnBNdTZkTWlubHY?oc=5",
-      "source": "Yahoo Finance",
-      "published": "Thu, 10 Dec 2026 14:22:11 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZ0YxYUJkQXhGanNuMURsajNiQVdWcFplVmwybEFxajYwUTFRNXdSYjVZd3Jqa2RIY2ZFMlFiMVdJNWJZYnYtbDZ1bDhUOFdyVGpVZHlhX3kzZ2lEOG5HdG9OTnk0RWM0eUdrTkxmRVFhUDUxZ25ocHpsbm50dWhicnBsRFdiWms3aHB2bkZ0cmc4ckgyUVVlT09HUmZyeGtPbFN0X0NoaHJYWjBqNF9OTzM4MkRNd2VUZTJLZkgxQ0Jodw?oc=5",
+      "source": "WSJ",
+      "published": "Thu, 10 Dec 2026 22:27:52 GMT"
     },
     {
       "region": "중국",
-      "title": "China threatens ‘countermeasures’ if US passes sweeping new tech controls - South China Morning Post",
-      "title_ko": "China threatens ‘countermeasures’ if US passes sweeping new tech controls - South China Morning Post",
+      "title": "Can hurting China’s economy save Taiwan? - Engelsberg Ideas",
+      "title_ko": "Can hurting China’s economy save Taiwan? - Engelsberg Ideas",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQ2JFS0dTT3ltOE9HTFEyWWNQX2gxX2EtQU53OHhPdDZ4XzVLZHY3NDFpOFB4ZFFLaU40TmRiZ1lvd2lsNkstT1prc0l1WkFaSTRPeWxxN3dmai1uWDNFYUY4X0pOZ1JtOXNTb0FBTVNPSzY0blNZbjlxU1E4NnZaZG1LMlV6S1U5dlJvcUVSUVpsR2o1VmJETDhjQ3R0SzZWaDVmdDdqRFVZNVplZEtwRjltTDdZUmVVREEwWUFpWVdTWlJEQ204aENn0gHKAUFVX3lxTE93cTNWdFlEbkk5VW50M3hMc1VaTW4yWjdTTVBFSjQ1OWc1UXdkZFlUNDNXcEZkQmxBUUwtWi0weE80SnNMaFFja1hzM090dG02WFVPWFozS3AyQnZoWndUckpuR1ZnNTNHamI4MUY5YUNiVktyWGFRLUZtaXhZQnpIRTdONFRQZ3NNMFdsYW1MZWxUVHd0UEVNYXcyd3FybWFQU0hjTW9UZTBYdzQ1VjR6ZW01NURHM0pEaUZPWF9jOUVvb0l4aDhfRkE?oc=5",
-      "source": "South China Morning Post",
-      "published": "Thu, 10 Dec 2026 14:41:26 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-      "title_ko": "China set to notch record trade surplus for second year in a row - and further exacerbate tensions with trade partners - CNN",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pTmNmX2NZTmIwMTJuSEhQRU9VcGtXYzBLOThKeWxwQ2N1XzBEQndXSUN4MDM3UzQ0NWM2bFVydTBCMFdzR0YyVXlqYjk4c1YyclNEU3MtZXVqSm5mN0Jja2NKcTZwOWFPUm1yV1dhV1h6ME10cWtiUjZhRFd0dWM?oc=5",
-      "source": "CNN",
-      "published": "Tue, 08 Dec 2026 02:52:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZGxxQmlCNUF4SUM2Q2lwMS1DVndBR2ZBLTRrb3NGMWxnUjJZc3BveFJJUmRUc0RMYWNRMmRRd3BGd3RqblBnQjN2Yi1xRkptQTVReElsVUNySUh5NWJmbi1SN05uQnZhSExJUTZFa3lNaUp6aG4zcWFiM1lCQ1FCTw?oc=5",
+      "source": "Engelsberg Ideas",
+      "published": "Fri, 11 Dec 2026 09:04:19 GMT"
     },
     {
       "region": "중국",
@@ -76,21 +67,30 @@
     },
     {
       "region": "중국",
-      "title": "The ‘important aspect’ behind why China just isn’t consuming like it used to - South China Morning Post",
-      "title_ko": "The ‘important aspect’ behind why China just isn’t consuming like it used to - South China Morning Post",
+      "title": "Xi Puts AI Job Risks on China’s Economic Agenda for First Time - Bloomberg.com",
+      "title_ko": "Xi Puts AI Job Risks on China’s Economic Agenda for First Time - Bloomberg.com",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1Vzem5DMldYS19qQmpRWTU4MW85aUVPSEhiODVxNGRaeHFMY0RvcG54QlViWmRwN1RlUllVcFZ6Rnd1UjlRNnNKdDRBdWxNZGVVdXlyMnZpMERnNVF6Sk1yS0dvTXJuLUZLWjA0OElqNHpQYzBOQ29HdUdPUmRER1drQ0kwX0ViUGN2eTlSSUlyc0h5VWVNSHg0N2lDc1NkWlJpcTMxMTc0SUZIZDZ6Sm96OXQySnJYS3hVdXlTQ1hqOC1tM0w4aWdLWFBUM21xcXIzT9IB1AFBVV95cUxNMkZtQTZjRU9GeEpOSGp5T0p6YjV4SzR0dkdRSkRna0pSbVhFcnNxVEhDT0ZzSm1ZY1pZRWk4MU00QWlMZV9FWUlBenJCZ2RuZUkyODQ0T2RPdWF6cXV5cEI3Y3k4SnJpNDkyX0U2elZfYVB5MHh5TzZCOVBER0lRcmVxWE1FZ2ZwWmtiUjUwWmh5U04ySTZjdzRCQzdaQ0VteW9xNXBybkJKQjRvYjhpbnNRZ25Ld0haSWQzM2ZzbDRmcE41V0tmZTlna2lxTjJJcGRTSA?oc=5",
-      "source": "South China Morning Post",
-      "published": "Tue, 08 Dec 2026 03:15:45 GMT"
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOFJUV2dEM0pHcHUwUl96Y0NsSmZMRXZsTmpqZjY1ZEFzLUVHNW9WSkhhd0E2WGhnYkxmZTZ3Mk9GR0ttYWFPYmRMakl1TVA0bHNXRVJoeXNTZlVESXFjZnFLRzJoN1Q4cW5GckNMZ3lUWjlGQUFhWFZucXBoR3RDUnRKMlR3LWhrQmZSaFZvTVZhX0xETldzNmZYYXlJNXJrVDNDQlFTSnFiSW14aElCVQ?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Fri, 11 Dec 2026 14:19:27 GMT"
     },
     {
       "region": "중국",
-      "title": "China’s exports jump, imports surge as trade surplus nears record - South China Morning Post",
-      "title_ko": "China’s exports jump, imports surge as trade surplus nears record - South China Morning Post",
+      "title": "Live: In Focus – China's Economy Ahead - CGTN",
+      "title_ko": "Live: In Focus – China's Economy Ahead - CGTN",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZlVPNFIwU29NaHYwRllpdXVKUi1VU0ljMnJKTzg4VHlKWmJ5LW5PaDNjcXhidDJON1l6bmtPSmpSMUhfY0FxVThDVHZONDQxVkVEVm82MGlhWktjbXgwaXdtTlByM1lheWx5VU1lRmU4Z1RpWHpSU2xvRVk4LWF4a0Z5RkVQcG5EWHV5Mml6d2R0NkZmaENqajdhb0JGSXFyeHRlcG9zbjUwRHJVTkFoMk5pa3lIRjlQZmZacGs3bk5peG5IRWI1ZzJwenRhQ2t00gHQAUFVX3lxTE83Z0c3cUFzSktzUDJNQXZpTkxpQy14T1BWTVdZX2w0NVYwUXJMQ2hrTmVORzFtSjFPemtqWjFMaTFMdVNTRXA5WDQ1ak5OR25zSFRhOFNYTmhjU1FKQVFOcy1FOTc4Y1N0MDI5TFdESEEzanA1SWRxS19zdVA1eTFVN1ZhVUJYM0pSRGcyVjJ1XzFoZEVhRjZvajBVbHdhN2JFR1M1RkFNZHB1Z1BtUy1helVRc3l3RVJObDhFVnlvMVhrTS13Z1Jmak0yUThfeXk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVjVQS3lGcHU5SXo3bWIwQW5RaW8xMW5ENjhZbXZ0ZHl1bnJRUG5kVGJZVDNjMVVkZ0dBOUZJNjhMR3dSWFVfcE5USTJKS2hLX3hkbUFLTW1KVElWaDJJVWdmWS1tNG5SYWZpYVRpMG42Y3V3LW56dmEzWi16cGZCYTRUNkYyWlg5ZzFWNkZ6ZjlTUWk4Vm1Z?oc=5",
+      "source": "CGTN",
+      "published": "Thu, 10 Dec 2026 12:51:08 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable - South China Morning Post",
+      "title_ko": "Beijing urges officials to ‘move quickly’ to keep economy, markets stable - South China Morning Post",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd2hzR1BaMGdWQl8yZzRpWUdJN1dZWFZ1ODhKMWc0ZTl3TUprLXlSMXRjRXBhQUxfQXNpZmtRVkpDMmxRWHFMT1UtbVVGZFZxSmZGYWZBcml1TDllQjZrOHBta3NTWmJ5aDg5dFBSdjFtTFZfNU9oNkd0R1QyQVBEVkZLVk5sTmpfYzFNQjVELVpxd1VhZjJWTDZ6QV91Y2hZSENVaTdoWjdEamQ3MlZnMmZ1WFVuQW52aU82bnVnMjfSAcABQVVfeXFMT2VwSVk0RlFwUERWSks2R3VtVVdUcWg1blh1MVYwSWV1Ykw0YmFfTmV3a25HVWF1c0RBeXlMeWdLWUhaNnlqaDRDM2FKQ29DamhGS3ZLV1habFJyenRhTTBPZFBzdXg5MUtqOUVLaUd0SUlzd1pwcE53RGpRaF94ZG5ycGJwOEtReVRTek5VdmJ4UVhmYVczQURsTDZlRFBrWldrVHBTbUx2OUpPcFFlbzlZRXJtcE1DVmROUW9WUjh6?oc=5",
       "source": "South China Morning Post",
-      "published": "Tue, 08 Dec 2026 02:45:00 GMT"
+      "published": "Fri, 11 Dec 2026 13:12:19 GMT"
     },
     {
       "region": "유럽",
@@ -103,21 +103,12 @@
     },
     {
       "region": "유럽",
-      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament - European Central Bank",
-      "title_ko": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament - European Central Bank",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography - European Central Bank",
+      "title_ko": "Bank resilience in the age of AI and emerging risks to cryptography - European Central Bank",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRVBHOWZWSW9aazZQZ29IWWpldkxBRlBfbDZRWWJKWE11R1dxMWZDVEFzaWRMdWZFUlVXNi1XNDlCeDh6R2pSVHdTbDhiMUw2Y0xSSnplUHlJdXNPczZldmlLSEJvanNQUmVjOW9RajBXdkZMWmdQYU91a1I2UkJBYzlsSDZhNWdvb0E?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRU1RXzI0U1lGUU0wbHZURV96b19tZXptbjFJaFNDUE9ZOE1mbHY0TkhNTHNPb0g3dGVSRE1WMnM0SmRXWDV6OXhfS0YxMDJSOVJWeF9BY2prQ0ZyTExIRm9XS010ajdhbDRLNWlEYldlM3QxR0dXN3B2bmxMaEh5YkJhM0pBMGs3RXc?oc=5",
       "source": "European Central Bank",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Outgoing ECB chief Lagarde named World Economic Forum chief - AFP.com",
-      "title_ko": "Outgoing ECB chief Lagarde named World Economic Forum chief - AFP.com",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnBNcndVOWd1alA2YktiTXdDYlE0Z2RadnNZLXhWRXZnUUdOUlViX244TFg0UTZpcV9FN2lGMFhGWFV0SDhkSGx6X3ZzVXdmNmpHQnAzU2VlYkc3LTlkWXJ1LVl1RzJZMUVUVFYtZXR5OFJvV1E4M1g0UnZhNXR5WjM0dmNrMXZxU2c?oc=5",
-      "source": "AFP.com",
-      "published": "Fri, 04 Dec 2026 19:20:56 GMT"
+      "published": "Wed, 09 Dec 2026 17:35:27 GMT"
     },
     {
       "region": "유럽",
@@ -130,12 +121,21 @@
     },
     {
       "region": "유럽",
-      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum - Al Jazeera",
-      "title_ko": "Outgoing ECB President Lagarde picked to head World Economic Forum - Al Jazeera",
+      "title": "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances - EUobserver",
+      "title_ko": "Next ECB chief backs joint debt for EU projects, tells debt-laden member states to fix their own finances - EUobserver",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVjFpSzNxYy1SVGR0MVREZEl4aUlrZzJWMnpyMVNmbTNWMEVuc1lHamVtcmJEdWtuRmp5UndnOGtsMmV1bjk0RFUtVFJrU19vZDAxcUdaOEg2SHdHaVBJZWVoQ1FmTGhSbU9lX3dtZ1VDdG5aTGpiWWxPZUloSzNuRV9SV0twSDd5OVdCZE1kUWhnRTBWbDBZa1hyb2xaUUVYZEN2d25hNk5ENUJHMVYw0gG0AUFVX3lxTE5sNEUySWNoT3pvbWFqd3ZKcEs3aU1WZlB6ZXJ1VnAtUEdBQUI5UFVDOWtkWlZ6QzhnODZnUVhtZ2Rkc0pzSkhkc3RrdldDbDZnUnlzSm4wUEZCdVl0VjVsbEoyRUlhYUE0VUtud2ZoMUUzWnRmQVJ6UTVSeGg4a20wUnB0VXljb3RIREJ0TjhwSUlHa0ZxNGp0QV8xYmZSSzBOMTJZZlJ2a09MY1Y4dU8tMVZiVg?oc=5",
-      "source": "Al Jazeera",
-      "published": "Fri, 04 Dec 2026 20:23:19 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOX25ZX3ZHUHhsWVBEZnhVcGdCN2VLQy1aTkF3OFgyOG56aHRBdC1VRHlZNFY5cHNwUy1aNHhYbHB4UlExZFJ2LTdlbkRIaEh2RzdIaXY5czNYeFM0THdQZjdBUlBLTjk2Tmx1NHE4ZzF5YzdBaUxORkRoVl9zWmhaQk5JemdmMDhPS24tSVZZNlFIUjE0amJ1d05abVY1a2V0Sl9NNkFzc196bElZZ04wYXI5MllLQVhQWG5ta0NQVzFPM01HUFkxbTFHTFplVjlW?oc=5",
+      "source": "EUobserver",
+      "published": "Mon, 07 Dec 2026 17:16:33 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "ECB Leadership Change Puts Europe’s Monetary Independence to the Test - EU Today",
+      "title_ko": "ECB Leadership Change Puts Europe’s Monetary Independence to the Test - EU Today",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBPNWJJbUw1NEl0VzNRQXJRXzVWVnY2eWg1MEZsUWVlUU9lRU5yeGRvdnZNQ1NpNVlNSUFVRlZKNUl3NUtZOFlSSXR6RjVRMm00Z2I2cG1wMmZIMVB1NnY3alJIdmpnS3lpdGRhNkxiTEZWVndjRXc3QmRB?oc=5",
+      "source": "EU Today",
+      "published": "Tue, 08 Dec 2026 07:00:00 GMT"
     }
   ]
 }
