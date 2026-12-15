@@ -1,16 +1,7 @@
 {
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T06:04:16.420502+09:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T05:56:38.608513+09:00",
   "articles": [
-    {
-      "region": "미국",
-      "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg",
-      "title_ko": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
-      "source": "Bloomberg",
-      "published": "Mon, 14 Dec 2026 17:38:02 GMT"
-    },
     {
       "region": "미국",
       "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
@@ -22,93 +13,102 @@
     },
     {
       "region": "미국",
-      "title": "How will Fed rate hikes impact markets? - UBS",
-      "title_ko": "How will Fed rate hikes impact markets? - UBS",
+      "title": "Trump Touts Stock Market Gains, but Marco Rubio Says for Most Americans, the Economy Has 'Nothing to Do W - Benzinga",
+      "title_ko": "Trump Touts Stock Market Gains, but Marco Rubio Says for Most Americans, the Economy Has 'Nothing to Do W - Benzinga",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNd0JMb0F0a3FMYlBLczZaems2WkdQMlBQR0p4bUNvWGdwZzk2YVFHeWZUaWRNU0RVSC1QRmVyS1k2Z1VONDFGR1RZOHprQko3amNSekdFS2t2ajdKY1UyX0JUYk9lNk8tTmsyaGdJZmQ2a0VSZTJTdS10UXFObHF6X2kwVHJWUHMwWXB5Skhn?oc=5",
-      "source": "UBS",
-      "published": "Mon, 14 Dec 2026 03:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQcWxVdVZXelMxUkVnMjNidjctSVhrMUJldnlSaG1EMEw0bXpINHdoX05sU1ZYLUZoTUoxa2NhS1h0ZWUxaU93RU1FdUFrRUJ0Mm5jSVhnOGZiY1BhVlN6SmNGWjdOaUdhRHVvUjFwNW5qaUs4ZUpKejh2b0g5NElKUTRjSEVtUnVfYlFMMk9YVlZjbFJ0aVp5cmtBeG1KbWVDaS1nSXVZTWEyanFMNlpGRlAyOW9oMnJ2NjBOYnFaZUkwQnh2SVlwSkdTWVcwUC0yQ05yYmNqM2ZrcWJQREhaek00cUExelRPNF85eFQ2bHN1VzlTYnJEUEVCMjNKU2ZyS203Wi1tU1p0UDZUdGJQM0lVZ19jdEtXNVp3Ng?oc=5",
+      "source": "Benzinga",
+      "published": "Tue, 15 Dec 2026 15:45:07 GMT"
     },
     {
       "region": "미국",
-      "title": "Wall Street wobbles as bank stocks fall and tech stocks swing - Boston Herald",
-      "title_ko": "Wall Street wobbles as bank stocks fall and tech stocks swing - Boston Herald",
+      "title": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
+      "title_ko": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUEtpU1RDZlVOeVVTRHRDSVVBZm9KemZISGVETWNSV1pPVElSMW5pQWlfakRFQTZqTVZPdFBVanZobDlON1o2RkZqXzdhWFFrZ25INzlISlFEaGRVcGNOY2sxRFpZdjBPRWJMTlJWTWFGNkFUaE1r?oc=5",
-      "source": "Boston Herald",
-      "published": "Mon, 14 Dec 2026 15:38:02 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3Y0d0F5YTlNMURkOGxiM1pHZmFvMlRWWm9pX1lXNHAyaUVvWlYzREs5NlV0MFFoUkwySDYwQWpDdjZ3bjVOSlJmeW9WR2FVM3YyVG1yZXdqbGJpXzJxTmxPRnQ2MXRBLVBLdUNHQkJ0aXMtWE10R3FnbHlrXzFFLVZ4TUhRM3I0c2w1SVlpOWV0TGJMajB0aU1wekRwc19jM0dVS1k0XzJLcGVo?oc=5",
+      "source": "Barron's",
+      "published": "Fri, 11 Dec 2026 19:57:00 GMT"
     },
     {
       "region": "미국",
-      "title": "As 2027 nears, fears of an AI bubble burst have waned but not gone - Al Jazeera",
-      "title_ko": "As 2027 nears, fears of an AI bubble burst have waned but not gone - Al Jazeera",
+      "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg.com",
+      "title_ko": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg.com",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc0dhaGJHVDRIdTRFT1hnU1pXRWhITTZRMW0wOTlhdUhqaXJ5MjRvd0lESmdpT19oZUJNdDVKT0E1R1g5TWpNQ185U3hqU1p5dTBJUGlIR3dXcFlJejh6Q25mRzNIanE5MmNRY0pLbXltQ2hsUGRlS0JLeWlURXNRTzhSU21JcHU5SW5fQUZjdmFsdGVYUy1ycDZTUmdGdmxjVWZFNjlZVHVDUDVsUmfSAbMBQVVfeXFMUE9NYnB4SE9PU2JHVm0xS1Q4V2FHWU8zMnR2SVpKOS1zdWZ4Zm44dEpteU1HX3pOVHNzMmtPZHo2OHBfcUJ4VTg1UnRkYVhFd3N3ZEIxLWJRNzZDWUlBRTV0Y3l0NVZnSUhSSmdqZ2JTdnBmRE01LUE1UHo2aVd0UHk5SXhtV21GNHBiTjVKUDBWMDRnTmpocG8wNldQRjlGQmQ1Y2Zfdkg4T1RIYnp1UXFtUUk?oc=5",
-      "source": "Al Jazeera",
-      "published": "Mon, 14 Dec 2026 00:10:43 GMT"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Mon, 14 Dec 2026 21:32:41 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - Nasdaq",
+      "title_ko": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - Nasdaq",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUVsSjh5QXRjUm9FNmlNb0E5bkpMRm5zc0dOQVpVWC04T1ZmX0JxMy1WR1NaalJNMUVOVEtBRDIxYjRoQWlmUUJrTldocVl2a2dhQ1FZSHQzay0yaHNOVnlJM3FRVk5nb2xhSlg0bTBzTlJFT1VkRjBvd3o4Z0FvanVZMkF6UjZMUkZDamRNLUpvYVROZUxxM2tCTUV6cnhtWU9LR0lhaHFKZWpGQ0ZseFZxOUI5eTZSN1hiY253NA?oc=5",
+      "source": "Nasdaq",
+      "published": "Sat, 12 Dec 2026 09:24:00 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China’s economy limps towards year-end as trade risks mount - NBC News",
+      "title_ko": "China’s economy limps towards year-end as trade risks mount - NBC News",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnRxUHJBMmhxWFNSc3Y0UEswWW9LSUJpSy10QnQzUE5ubEFldmFYeUVDc0tZelZiVU45N3J6OUdEM1UtZVpCWTF5WG5lWDlKNTFGdFBQV3IxV1RzejU3bzU5bmNVbUxzQzdXTmNKbkFWMm96VVhJMnVRZ0dMSjZ5b2VCRlM2UUdZUnRuUnlNM1VfRVYzSzg3b2pB?oc=5",
+      "source": "NBC News",
+      "published": "Tue, 15 Dec 2026 09:58:11 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint - CNBC",
+      "title_ko": "China's economy shows continued weakness in November as key economic indicators disappoint - CNBC",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MSnVzU0JpSnlra0c3VTZxbzFWb3RWdWtXblhlNG02ci16d2VmWU9IRHQ0bXEtaXp1c3RiN3Y0ZjZ3WGlzUEZxazN4eE9tNEE4VkdoY1Q4RUN0aW9MWE1jR25za1hpaVFOV29iTTVhOURKb1NENlJLQTBDUWbSAYIBQVVfeXFMT25icXdzWlMwV1RwZk9QQm1PNmVDZDZlMEt0bHgtamRnWngyakFzNURwT2N2VFRIZU9IUnl1a2lxWkpJWGhuankwakJsV3Fyb0FMRGpwT2JzZjJjVkxYZzhjREdOZmNDQS1DSXpuMHFOZHd3X0dObmF3Qkh5bGV5VEVnZw?oc=5",
+      "source": "CNBC",
+      "published": "Tue, 15 Dec 2026 02:04:00 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China's economy falters as consumption and investment weaken - Nikkei Asia",
+      "title_ko": "China's economy falters as consumption and investment weaken - Nikkei Asia",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFNuUTlFVTFoeklzQWhueHFfUHVPb25WSGViT0o4SDZUeFp4eUJieDlnODdhSms5TlQzdnoyUjF2bUVhX0pWOVpOQjRZYkwydDc1dlFZXzNhcHF5ajQ1R3g3TUtETm9rdlNYVXRBUV8wai01aFpGOGlBcDd4ZHZDcUZYZUdoSmZ5QS13VU9YX01OTXluQWlR?oc=5",
+      "source": "Nikkei Asia",
+      "published": "Tue, 15 Dec 2026 03:51:00 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite - Bloomberg.com",
+      "title_ko": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite - Bloomberg.com",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Tue, 15 Dec 2026 10:26:00 GMT"
     },
     {
       "region": "중국",
       "title": "China could restrict rare earth exports if US passes new chip controls: analyst - South China Morning Post",
       "title_ko": "China could restrict rare earth exports if US passes new chip controls: analyst - South China Morning Post",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5",
       "source": "South China Morning Post",
       "published": "Mon, 14 Dec 2026 14:00:10 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post",
-      "title_ko": "Why scrapping late penalties hasn’t eased pressure on China’s food couriers - South China Morning Post",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQnd3ekJfRmgzYjROc0Q1SmU3UmlpT3A4dm53R2ZuZHJBelF2YXpPWm43bXI2dWQzZ25BeWJoc3R3YVctT3owUkVCXzRqQ3NvMFV1R28tenJjTXlybHdKcFE5TFBhVzdOUk1yT0Exd3RKUm1rWUV1M1FQbmwtMXl0SmhZWmU0Q2I1bU9QRFRMdFNESUlySFFPZEJlb2lPT1VUb2EzR0ZaREdTOE9SWF9IZmdPRU45WEZXbUhIN251a3hXRDk2M1laLUlicWJlRWlhRWdUV3E1WTNqSkdZOTcyRdIB4AFBVV95cUxObTI0cXlnbVk0aE5Sc3NranpxYzhDcXVLaGRiVGwwSFJVUkZScnhjb3A4TVNDSHIzZzh1ZFV6QUkzMHRjNGVuRm1RcmlaZlZoM0JQZXFjV0poa1JzVmVQd2J4TVJ6U3dPWXJ6cG9DR25uMDd6R1BORVdQZ0lIQi1rRTR2VDdzVnlzVmUycEVEVDA2RmNaUlgzaGNQLXlyd2JGVWF2RC1meWVndV9XZG90QXJBbkNpeEhQVlZ0YmZpSTJaSTVla2p2LU1WNXY0T2w3SGJHWFF6Qk5MbFpBQ1NFQw?oc=5",
-      "source": "South China Morning Post",
-      "published": "Sun, 13 Dec 2026 09:00:07 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "Facing the New China Shock - Paul Krugman | Substack",
-      "title_ko": "Facing the New China Shock - Paul Krugman | Substack",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
-      "source": "Paul Krugman | Substack",
-      "published": "Fri, 11 Dec 2026 11:30:54 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "Can hurting China’s economy save Taiwan? - Engelsberg Ideas",
-      "title_ko": "Can hurting China’s economy save Taiwan? - Engelsberg Ideas",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZGxxQmlCNUF4SUM2Q2lwMS1DVndBR2ZBLTRrb3NGMWxnUjJZc3BveFJJUmRUc0RMYWNRMmRRd3BGd3RqblBnQjN2Yi1xRkptQTVReElsVUNySUh5NWJmbi1SN05uQnZhSExJUTZFa3lNaUp6aG4zcWFiM1lCQ1FCTw?oc=5",
-      "source": "Engelsberg Ideas",
-      "published": "Fri, 11 Dec 2026 09:04:19 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China is defying the laws of economics to manufacture ever more - The Economist",
-      "title_ko": "China is defying the laws of economics to manufacture ever more - The Economist",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0Fqb2NORmFzXy1KRGtSaDJqSDcxdTN2REJIOG43Y2ZCM19rMFZvY1lNeHBNMWhlRGRxZWNnVGdJODExWmw4TFNjdndGc05tNUJUMUxfTXlBZDlpNWNjN2lwbDd3YVZMbEJBRC12bmNHRDZJWVF6Mkh5VGhoQTlkcFNEWXo1NlFPMzVhTlJrVHJNU2RPTkppU0FSTkZ4dkhIRm5xblg1UDE5d1F3ZE14UzJ2aEEwek8yTDVRVHRn?oc=5",
-      "source": "The Economist",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
       "region": "유럽",
       "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
       "title_ko": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOWhIWHZoa1F0bG5YLUZtRFRua2hfQWFGaEI3LTJoQW9xT2RSWWRKS2E0RVZzWEhlU3huTDFxM0ltek13bVBRa3NuNE5XT1JVdXktNjJWQkJGMUR4bEtsUmhKWXJxVXJDbzdpaDgxV2k4S2k2Y2tCQkE2UHhaQXZINF9ZRWNydGpn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
       "source": "Morningstar",
       "published": "Mon, 14 Dec 2026 06:00:00 GMT"
     },
     {
       "region": "유럽",
-      "title": "Bank resilience in the age of AI and emerging risks to cryptography - European Central Bank",
-      "title_ko": "Bank resilience in the age of AI and emerging risks to cryptography - European Central Bank",
+      "title": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+      "title_ko": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRU1RXzI0U1lGUU0wbHZURV96b19tZXptbjFJaFNDUE9ZOE1mbHY0TkhNTHNPb0g3dGVSRE1WMnM0SmRXWDV6OXhfS0YxMDJSOVJWeF9BY2prQ0ZyTExIRm9XS010ajdhbDRLNWlEYldlM3QxR0dXN3B2bmxMaEh5YkJhM0pBMGs3RXc?oc=5",
-      "source": "European Central Bank",
-      "published": "Wed, 09 Dec 2026 17:35:27 GMT"
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
+      "source": "Reuters",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
       "region": "유럽",
@@ -121,21 +121,21 @@
     },
     {
       "region": "유럽",
-      "title": "ECB Approves New Euro Banknote Design with Birds and EU - UkrMedia News",
-      "title_ko": "ECB Approves New Euro Banknote Design with Birds and EU - UkrMedia News",
+      "title": "Spanish economist to become new European Central Bank chief - Al Jazeera",
+      "title_ko": "Spanish economist to become new European Central Bank chief - Al Jazeera",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE90ZzNyLUNDX0t1dkhxMlhVZFVKRF9KY1psTmFuMm1hcTZSbzFtMEJpZmdwV2xDTUFKRTc3eDB1T1ZrTjJJU0d5a3VzTlhQcks5QVRtYmhwX0xLRTVydkpvMmRhQmxPc2o4QVI2ZGEwelNlOUtqVnJYYzB0aHFZQQ?oc=5",
-      "source": "UkrMedia News",
-      "published": "Mon, 14 Dec 2026 19:11:59 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpudUw3QkoyTGVqN3hoN3lmcFR3bDNGMFpxSzVsd3JrajNuTHp5dVg3WWVieklUeG1RdlNPbnVCeFVQZEZmeTItU0h2ZDAzRlAxSVdNTUs0TGNybExrVVc3Z2ZneXV1TFp0SHRLS294VWZiQzBMdVdidzY3MUZSMVRrVW5oUDl1ZVI3Tm84RWZZYl8xNVhRMGhrZmNVaS1rbHpB0gGoAUFVX3lxTE55RDFtNjlya2haWHhybjRodGJGcUFJR2tpOFVGc2FqRnJEMGotRXEtdVh0TnNWLVVUcVBiNk10X1pPR2ZnOHY4blYtR05SYWs0WXhNYWdGSjVLNTM4SXlSOURrWXJCajNLaUljYWtwMFNZUzZqb2pPQkZ2QUZtM3FCeVdyYkZ3YnZPYVJ2d3RSSFV4WnZQUmM2Zlo2cS12ZWhEbEJqcTczVw?oc=5",
+      "source": "Al Jazeera",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT"
     },
     {
       "region": "유럽",
-      "title": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
-      "title_ko": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+      "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
+      "title_ko": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wbFZhU2RTR2lzYXhWdFpyZmFnSmJ4TW1DYXJiVmJaaE9NVGROMEhEajM2TzNlTjRrbTZFSlpxQ0gxa2FXbk9CV3ZMTTl0SVdOZHNDa3hPMEp2SkRYTzZobGxmOG0wX0tVa3drckwwV29xUUs1bWRIVlhFVXVlQdIBgwFBVV95cUxNYzRrZDU0VWpsdFBpTEt6b1dnd2paU1pSOG5hdTljQi1yZkZBdU5SVTgzeGQxNVFPS3pLUWw0SXUzVEJVSFBzZVZnc09mcEhYbVQ5ZWMzX3NwajRnMERfSTBGR2pkX2s5MzNHdGZXd3VZbTI0MlNieUMwZmd6OEdRSURlTQ?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 26 Nov 2026 08:00:00 GMT"
     }
   ]
 }
