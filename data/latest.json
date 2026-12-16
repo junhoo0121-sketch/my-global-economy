@@ -1,102 +1,102 @@
 {
-  "date": "2026-12-16",
-  "updated_at": "2026-12-16T05:56:38.608513+09:00",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T05:24:42.610121+09:00",
   "articles": [
     {
       "region": "미국",
+      "title": "US stocks jump, powered by tech shares - Reuters",
+      "title_ko": "미국 증시, 기술주에 힘입어 급등 - Reuters",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 16 Dec 2026 19:58:18 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027 - Morningstar",
+      "title_ko": "올해 AI 투자 2배 가까이 늘었다. 투자자들은 2027년 둔화에 대비하고 있습니다 - Morningstar",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORTNqN2F0dHBuMVpIa29QVlJMUzhxYVBNM3BMRlRxX1JtdEg1R1F1VTV3YkNHSy1iYk9CdUpIRnZEdWpuV0hmc3RlYTBhWVRVSjJ0WnBwVGhIQ01waEpGQ2hCZU5Ec1M2V1hkeEFJc21ZOUpzemFzTGx1ZkFxZWhwU2N1d1NWUlVVQ3ItdFMwQVRBZmNXd2tjRXN5LWhFMG9XWHE1UWRFd1J5dDFfR1FxUWNaei00cUptOG5z?oc=5",
+      "source": "Morningstar",
+      "published": "Wed, 16 Dec 2026 17:33:30 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "What does 2027 hold for the economy? Experts predict 6 key issues. - CBS News",
+      "title_ko": "2027년은 경제에 어떤 영향을 미치나요? 전문가들은 6가지 핵심 이슈를 예측하고 있습니다. - CBS 뉴스",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQS18wTzhEeWY3M1RqQzl0MWlJTkFtZHdwUjdHcEI3Y0JxU0s3MFdOVUZ0U3B6V2lBTmo3dFdqMzRESVg3YlZ0ZFd5RWl6WDBQd2UwVDRrZzZWX2hRWWtlbnh3c2M3c0JMU2Y5MXhDZTYxbDNRX3RhUWY4bEdoQnBXVVRn?oc=5",
+      "source": "CBS News",
+      "published": "Wed, 16 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
+      "title_ko": "놀라움의 해: 2026년에 투자자들에게 회복력에 대해 가르쳐 준 것 - Invesco",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
+      "source": "Invesco",
+      "published": "Tue, 15 Dec 2026 14:18:32 GMT"
+    },
+    {
+      "region": "미국",
       "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "title_ko": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "translation_ok": false,
+      "title_ko": "Citi 자산 전략가가 주식 시장 매도가 투자자들이 패닉에 빠지는 이유가 아닌 이유를 밝혔습니다 - Business Insider",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
       "source": "Business Insider",
       "published": "Thu, 10 Dec 2026 18:55:00 GMT"
     },
     {
-      "region": "미국",
-      "title": "Trump Touts Stock Market Gains, but Marco Rubio Says for Most Americans, the Economy Has 'Nothing to Do W - Benzinga",
-      "title_ko": "Trump Touts Stock Market Gains, but Marco Rubio Says for Most Americans, the Economy Has 'Nothing to Do W - Benzinga",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQcWxVdVZXelMxUkVnMjNidjctSVhrMUJldnlSaG1EMEw0bXpINHdoX05sU1ZYLUZoTUoxa2NhS1h0ZWUxaU93RU1FdUFrRUJ0Mm5jSVhnOGZiY1BhVlN6SmNGWjdOaUdhRHVvUjFwNW5qaUs4ZUpKejh2b0g5NElKUTRjSEVtUnVfYlFMMk9YVlZjbFJ0aVp5cmtBeG1KbWVDaS1nSXVZTWEyanFMNlpGRlAyOW9oMnJ2NjBOYnFaZUkwQnh2SVlwSkdTWVcwUC0yQ05yYmNqM2ZrcWJQREhaek00cUExelRPNF85eFQ2bHN1VzlTYnJEUEVCMjNKU2ZyS203Wi1tU1p0UDZUdGJQM0lVZ19jdEtXNVp3Ng?oc=5",
-      "source": "Benzinga",
-      "published": "Tue, 15 Dec 2026 15:45:07 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
-      "title_ko": "The Economy Could Grow More Than 2% Next Year—If the Stock Market Cooperates - Barron's",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3Y0d0F5YTlNMURkOGxiM1pHZmFvMlRWWm9pX1lXNHAyaUVvWlYzREs5NlV0MFFoUkwySDYwQWpDdjZ3bjVOSlJmeW9WR2FVM3YyVG1yZXdqbGJpXzJxTmxPRnQ2MXRBLVBLdUNHQkJ0aXMtWE10R3FnbHlrXzFFLVZ4TUhRM3I0c2w1SVlpOWV0TGJMajB0aU1wekRwc19jM0dVS1k0XzJLcGVo?oc=5",
-      "source": "Barron's",
-      "published": "Fri, 11 Dec 2026 19:57:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg.com",
-      "title_ko": "US Stocks Set to Rebound as Investors Brace for Oracle Earnings - Bloomberg.com",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkQ1VllhUTRGQU9sRFNCVXVVRHpfYkMtdVdfV0phUFV6Y2x2ZEpxa3RhSVNVc2V0NHhPSTlnVkVVQ3llLUo5c0pjNGhjNHh5TWE5NS1RZzF6STg2X2pjSzJ5dUJwbU1HN2dxR2ViWjNaR3V2X0RpUVJaNjVDN1FDRE04cU5mcVVVeExVLTl3N1NUUUJlcDVoLXNLVEhYaWVUeVdvTG5uTmV4U3FhUEJHX0V6bjM?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Mon, 14 Dec 2026 21:32:41 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - Nasdaq",
-      "title_ko": "History Says President Donald Trump's Economy and the AI-Driven Stock Market Are in for a Rude Awakening in 2027 - Nasdaq",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTUVsSjh5QXRjUm9FNmlNb0E5bkpMRm5zc0dOQVpVWC04T1ZmX0JxMy1WR1NaalJNMUVOVEtBRDIxYjRoQWlmUUJrTldocVl2a2dhQ1FZSHQzay0yaHNOVnlJM3FRVk5nb2xhSlg0bTBzTlJFT1VkRjBvd3o4Z0FvanVZMkF6UjZMUkZDamRNLUpvYVROZUxxM2tCTUV6cnhtWU9LR0lhaHFKZWpGQ0ZseFZxOUI5eTZSN1hiY253NA?oc=5",
-      "source": "Nasdaq",
-      "published": "Sat, 12 Dec 2026 09:24:00 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China’s economy limps towards year-end as trade risks mount - NBC News",
-      "title_ko": "China’s economy limps towards year-end as trade risks mount - NBC News",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnRxUHJBMmhxWFNSc3Y0UEswWW9LSUJpSy10QnQzUE5ubEFldmFYeUVDc0tZelZiVU45N3J6OUdEM1UtZVpCWTF5WG5lWDlKNTFGdFBQV3IxV1RzejU3bzU5bmNVbUxzQzdXTmNKbkFWMm96VVhJMnVRZ0dMSjZ5b2VCRlM2UUdZUnRuUnlNM1VfRVYzSzg3b2pB?oc=5",
-      "source": "NBC News",
-      "published": "Tue, 15 Dec 2026 09:58:11 GMT"
-    },
-    {
       "region": "중국",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint - CNBC",
-      "title_ko": "China's economy shows continued weakness in November as key economic indicators disappoint - CNBC",
-      "translation_ok": false,
+      "title_ko": "주요 경제 지표가 실망스러우면서 11월 중국 경제는 계속 약세를 보임 - CNBC",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1MSnVzU0JpSnlra0c3VTZxbzFWb3RWdWtXblhlNG02ci16d2VmWU9IRHQ0bXEtaXp1c3RiN3Y0ZjZ3WGlzUEZxazN4eE9tNEE4VkdoY1Q4RUN0aW9MWE1jR25za1hpaVFOV29iTTVhOURKb1NENlJLQTBDUWbSAYIBQVVfeXFMT25icXdzWlMwV1RwZk9QQm1PNmVDZDZlMEt0bHgtamRnWngyakFzNURwT2N2VFRIZU9IUnl1a2lxWkpJWGhuankwakJsV3Fyb0FMRGpwT2JzZjJjVkxYZzhjREdOZmNDQS1DSXpuMHFOZHd3X0dObmF3Qkh5bGV5VEVnZw?oc=5",
       "source": "CNBC",
       "published": "Tue, 15 Dec 2026 02:04:00 GMT"
     },
     {
       "region": "중국",
-      "title": "China's economy falters as consumption and investment weaken - Nikkei Asia",
-      "title_ko": "China's economy falters as consumption and investment weaken - Nikkei Asia",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFNuUTlFVTFoeklzQWhueHFfUHVPb25WSGViT0o4SDZUeFp4eUJieDlnODdhSms5TlQzdnoyUjF2bUVhX0pWOVpOQjRZYkwydDc1dlFZXzNhcHF5ajQ1R3g3TUtETm9rdlNYVXRBUV8wai01aFpGOGlBcDd4ZHZDcUZYZUdoSmZ5QS13VU9YX01OTXluQWlR?oc=5",
-      "source": "Nikkei Asia",
-      "published": "Tue, 15 Dec 2026 03:51:00 GMT"
-    },
-    {
-      "region": "중국",
       "title": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite - Bloomberg.com",
-      "title_ko": "China’s Industrial Output Unexpectedly Slows as Growth Woes Bite - Bloomberg.com",
-      "translation_ok": false,
+      "title_ko": "중국 산업생산, 성장 둔화로 예상치 못한 둔화 - Bloomberg.com",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOEtXcjVRMWhIUFhkYlMwbmhCUGJUeHAwdjB6dTJNLVE5cHRjd0FRSXBkc1BoSHJzSEM4dVVVRDhoX20yWWdlemU4RnY1T1g2U3pZa2N3N2dlQ0p6Qnd1U2xSb1lGV3AwOXZvQ1FUbWJsLW00R1RaT05WTTFNNDhnaFhkdW5STUZMekpEVlZMbGNLbHc1WHBRc0FxckNXN0RBWEExZ0t6c3hQbFZDRlVrSzRaVEZ2Zw?oc=5",
       "source": "Bloomberg.com",
       "published": "Tue, 15 Dec 2026 10:26:00 GMT"
     },
     {
       "region": "중국",
-      "title": "China could restrict rare earth exports if US passes new chip controls: analyst - South China Morning Post",
-      "title_ko": "China could restrict rare earth exports if US passes new chip controls: analyst - South China Morning Post",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5",
-      "source": "South China Morning Post",
-      "published": "Mon, 14 Dec 2026 14:00:10 GMT"
+      "title": "Despite high-tech successes, China’s economy will struggle in 2027 - The Economist",
+      "title_ko": "첨단 기술의 성공에도 불구하고 2027년 중국 경제는 고전할 것 - The Economist",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMUxaQ2FtTFRzSm1vQ3dBLVpSb2FnaVZsSDUtUWNIU0lDT0V6MG95R25jdFVqYnE2d2xYcDhIWGtySEFxVkdSTmQ4QVBjakNValg5TTBpTnlsbEpQcDNHTmc2UG05WEh3N00tRFVPR0Z1Q0tzdkNOaEd2ZFZ6aTJublV2ckpmZllDU09aSWVvOE9kekVyODg3ZjFBeGJMVUFIYy1QcjRZSVo5ZzA?oc=5",
+      "source": "The Economist",
+      "published": "Tue, 15 Dec 2026 21:52:53 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "China's economy limps towards year-end as trade risks mount - Yahoo Finance",
+      "title_ko": "중국 경제, 무역 위험 증가로 연말로 갈수록 위축 - Yahoo Finance",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOU91T2E0UUNCM1dYWHpralFVQ0ZTc19pTnkxOUNFM3V0bGFTYWxUX3ZRS2lsRmw1STRjUnFaSHBVVjh5VzZ6U0Nickh1MEdZYXVtSE5SNG0tVGU0NjZZc3BsSnlNUGJLTzJKTVduU1RxNFJzdFhlS3RuV0lMTHdfc1ZkeDR3QVdxZjhOc3JvcklQQm1laF91ZHJB?oc=5",
+      "source": "Yahoo Finance",
+      "published": "Tue, 15 Dec 2026 03:48:00 GMT"
+    },
+    {
+      "region": "중국",
+      "title": "BTC, XRP slide as Dollar Index nears 106, China's economy disappoints - CoinDesk",
+      "title_ko": "달러지수가 106에 가까워지면서 BTC, XRP 하락, 중국 경제 실망 - CoinDesk",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUHVBSVg3Y002SEdQbUItVGxyQ1ZXelF0MlRYS25qSUtnc0ZHSzZxbW9qc1B3dzFiaFNkcXphVHh2elVpWk1mUmExSmJET0NIVFVxbmprQmpEb1Yxc3BKUkNVeFVrV3dlWW5WUGFDcHdDT0NTVjc4Q1NqNmY4S0NNVmhRRGxBUFc2Y2FVa3NwQzFwc1RRY3U4VmlCNHBuVjJFQ3dKZDZhM0gzbFJNYWVEZ1V3S0liYnNjaGJpVkVoQktodmNWNG4zSkhGV2kydkZTMEVNcnlRbw?oc=5",
+      "source": "CoinDesk",
+      "published": "Tue, 15 Dec 2026 06:53:48 GMT"
     },
     {
       "region": "유럽",
       "title": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
-      "title_ko": "ECB Rate Decision: What to Expect on Dec. 17 - Morningstar",
-      "translation_ok": false,
+      "title_ko": "ECB 금리 결정: 12월 17일 예상되는 일 - Morningstar",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOHZoaWowOEZYWjFVS09XRkhmTzBmNmhMT2ZwMTl5U1RjQnpIN0dUcEhzZW1NeVVxQjJ4WmdMczRManRXUnFzdUxjSnNNT1R0YjduSExVZ19SQUwxODFUMzNQaER4VmpQZEJRSVFla3VDeDZ1RTItQ0Q2Q2hQUkl2R1lQYU9rRHZC?oc=5",
       "source": "Morningstar",
       "published": "Mon, 14 Dec 2026 06:00:00 GMT"
@@ -104,26 +104,26 @@
     {
       "region": "유럽",
       "title": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
-      "title_ko": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
-      "translation_ok": false,
+      "title_ko": "ECB 라가르드 총재, 정부에 여성 중앙은행장 선출 촉구",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
       "source": "Reuters",
       "published": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
       "region": "유럽",
-      "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
-      "title_ko": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026 - Bloomberg",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
-      "source": "Bloomberg",
-      "published": "Sun, 13 Dec 2026 19:03:03 GMT"
+      "title": "Panel remarks about the European economy during a discussion on the global economic outlook at the World Economic Forum - European Central Bank",
+      "title_ko": "세계 경제 포럼에서 세계 경제 전망에 대한 토론 중 유럽 경제에 대한 패널 발언 - 유럽 중앙 은행",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDhZSkFqUkU4TzM1SXRkTHRCQlBLQXFZVkJBYjVvZzF5cXpJSnRNOXh5amJhVjVzSi1KRG9IWTBiZVdxVWtXSWV3ZkYwWlpya3ZoZENDbTNoUFZ6TWlKQUxSak1yMmlJSzZDUkNnUXo5VTZJRHAzQm85T0xMbVVBMDRpT2xZSFNKOUE?oc=5",
+      "source": "European Central Bank",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT"
     },
     {
       "region": "유럽",
       "title": "Spanish economist to become new European Central Bank chief - Al Jazeera",
-      "title_ko": "Spanish economist to become new European Central Bank chief - Al Jazeera",
-      "translation_ok": false,
+      "title_ko": "유럽중앙은행 새 총재에 스페인 경제학자 선임 - 알자지라",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSUpudUw3QkoyTGVqN3hoN3lmcFR3bDNGMFpxSzVsd3JrajNuTHp5dVg3WWVieklUeG1RdlNPbnVCeFVQZEZmeTItU0h2ZDAzRlAxSVdNTUs0TGNybExrVVc3Z2ZneXV1TFp0SHRLS294VWZiQzBMdVdidzY3MUZSMVRrVW5oUDl1ZVI3Tm84RWZZYl8xNVhRMGhrZmNVaS1rbHpB0gGoAUFVX3lxTE55RDFtNjlya2haWHhybjRodGJGcUFJR2tpOFVGc2FqRnJEMGotRXEtdVh0TnNWLVVUcVBiNk10X1pPR2ZnOHY4blYtR05SYWs0WXhNYWdGSjVLNTM4SXlSOURrWXJCajNLaUljYWtwMFNZUzZqb2pPQkZ2QUZtM3FCeVdyYkZ3YnZPYVJ2d3RSSFV4WnZQUmM2Zlo2cS12ZWhEbEJqcTczVw?oc=5",
       "source": "Al Jazeera",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT"
@@ -131,8 +131,8 @@
     {
       "region": "유럽",
       "title": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
-      "title_ko": "Spain’s Pablo Hernández de Cos set to lead European Central Bank - CNBC",
-      "translation_ok": false,
+      "title_ko": "스페인의 파블로 에르난데스 데 코스가 유럽중앙은행(ECB)을 이끌게 됐다 - CNBC",
+      "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wbFZhU2RTR2lzYXhWdFpyZmFnSmJ4TW1DYXJiVmJaaE9NVGROMEhEajM2TzNlTjRrbTZFSlpxQ0gxa2FXbk9CV3ZMTTl0SVdOZHNDa3hPMEp2SkRYTzZobGxmOG0wX0tVa3drckwwV29xUUs1bWRIVlhFVXVlQdIBgwFBVV95cUxNYzRrZDU0VWpsdFBpTEt6b1dnd2paU1pSOG5hdTljQi1yZkZBdU5SVTgzeGQxNVFPS3pLUWw0SXUzVEJVSFBzZVZnc09mcEhYbVQ5ZWMzX3NwajRnMERfSTBGR2pkX2s5MzNHdGZXd3VZbTI0MlNieUMwZmd6OEdRSURlTQ?oc=5",
       "source": "CNBC",
       "published": "Thu, 26 Nov 2026 08:00:00 GMT"
