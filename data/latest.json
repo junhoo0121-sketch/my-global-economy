@@ -1,60 +1,24 @@
 {
-  "date": "2026-12-20",
-  "updated_at": "2026-12-20T05:17:44.976815+09:00",
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T05:31:33.824551+09:00",
   "articles": [
     {
-      "region": "미국",
-      "title": "The stock market is not the economy. Or is it? - Marketplace.org",
-      "title_ko": "주식시장은 경제가 아니다. 아니면 그럴까요? - Marketplace.org",
+      "region": "중국",
+      "title": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown - South China Morning Post",
+      "title_ko": "세계 배드민턴 챔피언 Shi Yuqi, 실제 AI 대결에서 로봇보다 앞서다 - South China Morning Post",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUktVMXdfQU1BRHBlM2p5eWx3VFE5TFdKOXVwVGlQeXptUHJzSmtfN1NEcG1IdHVTbDhEdlZGM1JQZUN1WWI4MnBIX2czOXVSa05ZTVFpY2dVQmZwR0tzcFlIUU41d3ZKN3FlSmtoTWRBVkd5LUZ6SjVEQnFlTy1XSzBTelZqR2JnU2MwNkhoZExGV2tVOHZfWElYeXRRYi1H?oc=5",
-      "source": "Marketplace.org",
-      "published": "Fri, 18 Dec 2026 21:31:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-      "title_ko": "놀라움의 해: 2026년에 투자자들에게 회복력에 대해 가르쳐 준 것 - Invesco",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-      "source": "Invesco",
-      "published": "Tue, 15 Dec 2026 14:18:32 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "The Biggest Economic Risks of 2027 - Council on Foreign Relations",
-      "title_ko": "2027년의 가장 큰 경제적 위험 - 외교협회",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
-      "source": "Council on Foreign Relations",
-      "published": "Wed, 16 Dec 2026 22:38:10 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Wall Street’s Biggest Warning About the Economy Isn’t Coming From Stocks - Barron's",
-      "title_ko": "경제에 대한 월스트리트의 가장 큰 경고는 주식에서 나오는 것이 아니다 - Barron's",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeG9Vd2JMX0xhRWlzRm9SMUpFMDhGa2EtSS1LME5LNzhOczF2b0dTOEF1MlUyb2ZDMm9ka0FFcEgwamdjNndacXBWcVVUQmRSMUhiMGVXdVQ0UEhncUxXSWtkT2dfTVBoZUZPNVA4QkRJa0NLa1hNVlJqZWpOR2xmdTllNGhlOXYySTZZVk5uSnU?oc=5",
-      "source": "Barron's",
-      "published": "Thu, 17 Dec 2026 16:00:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "title_ko": "Citi 자산 전략가가 주식 시장 매도가 투자자들이 패닉에 빠지는 이유가 아닌 이유를 밝혔습니다 - Business Insider",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1dmN3Z0Sjd5QXZicFdLeEtlaVJQOE1JbzhrdlE1Nmx6TlpDakMydFViQ1RnUUZvQTRqbWJuMkZiTVV0aHc4NmhzMUNMR29Zcmwyb013dGRoNHcwMm9NakRvQ2F5U21rcmY3YVZIMmhCMFljNElNX09NaVBMUUItMFplVFk2YjgtNmtsTjY1R1F2NnR6TDZXX2VuSFB0aE5TWjRCTEh3UUV3V2o0TFpnQzRxWjVYYXRlRFkydnpDdnlVam03VFJKZUFR0gHKAUFVX3lxTFBLTG5adWJCVnkxLWstTlItSlNSazRsYTBhSzNVZmxQWkNsTTh0RTAybUR3RjdpUGV2Q280MkJ1aGRCNi11a3ZESzIzY1NCd3YtX0dKNERCMWZicXp0dlhERnVXdmdVT1ZYUlM1VGR6ZHJXbHJwVjl6WWFvbHRHSEtDclJ5TXZyZ1d6eWpCaERZZmJZaE5ha1k4dGVEeWZ3X0ZkLVM5RDFldC1wcHpxLVczLXBIcWRqcEQwaGFCSWlhRFdMMEVOQ3NsWVE?oc=5",
+      "source": "South China Morning Post",
+      "published": "Sun, 20 Dec 2026 11:00:14 GMT"
     },
     {
       "region": "중국",
-      "title": "Raye to perform in scenic Chinese city, signalling a return of global artists - South China Morning Post",
-      "title_ko": "레이(Raye), 경치 좋은 중국 도시에서 공연하며 글로벌 아티스트의 복귀 예고 - 사우스차이나모닝포스트",
+      "title": "China to start issuing zero-carbon certificates for nuclear power in 2027 - South China Morning Post",
+      "title_ko": "중국, 2027년부터 원자력에 대한 제로탄소 인증서 발급 개시 - 사우스차이나모닝포스트",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUWREXzV0RVRobjc2RnYtZkVpZ1h0bFhYM2xTX2pIVlY3THZ4a3cwM2o3Zy1wczI4QmFHblM4NU1SZHJMNF9vNTRjUm1XVHFrMXFiaGE4ZlZ2WmUtWDVDb2FqMTNiUDdtMkFMdDR6SEtmVDdPWkFVdlc4ekJnV0ZYRzJLQndORVBjREczR2ljcHh4RHJxNDlORGZjZU5RakwxVTFJSHNuWEpEaGVfb00tNTZ2S3VaeEFBYTQxNDFncTlaU0g5S0Y1czNpQWV1V1nSAc8BQVVfeXFMTVRZb2UwTWtyN3E1b2V1VjQ1cWpyUng3UFlxUEtab3JSYmdjc2dpb29SU0ZPN3RDaVFaZ2FoX2NGcUlocm5neGl5ZnVlY0VRSEI5TWlZbThhYUdiX0s2ak55R1Y3MTlpamRnQTFpWWxWMFc1M1NMdDd6SUMzNnZTTDRxNm81MC1HUTlMWjFSNDlIeHhGWnNlMGFyUk1ZbGx0QmkzS2VJeVdHWUpxTWh1bjBEcUIyUzFpX3ZUUVFwUXNqYnJXWUR3VnhXSXh5Zlhj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZzdiTmpTRW1ORE1NMlRhWk56aHZDam5ZNVFyOXlUZ1Mwa1IyQ3B4NGMtZV9oZUwwS0I4eExYdnk1S215eG9lRXp6cEFTMWVucHlaRU9YeFhqUUhoWWdHWnNadFVMVE1jTFllRG1uczBEN29rVjNPY1ltaVlrajFaM2pNbi16V2o4NURSMHZKcDJSNWd1MjlWQi1zWDJ3TmRpcjBuaG5sZ2VhZDNSR25VamNCT2Z1N25pSXdLNmY1TdIBvwFBVV95cUxQZk5RX2RySXBnVGxtZ1Y0V1lQRGh3S3phejdFQzFFUHQtTzhlUnRmV3M0aTBuWFB5UTE2a3JBWW5OeTluZVJlN2pVWnFvZHVVYmdzMXI1ME1UZTBCSEFacUswVmhxeF81SjFVOWxiNHAtc3ZtQ2NIc2tyMDVxb25icnFzZVRpQUctNTNXTkxFcXhjNUNfalJOWEVBMW1zbjF3SDBPWGh1MGxOdHhzdmk1MVVnaWh1WEFRSHRkemxFOA?oc=5",
       "source": "South China Morning Post",
-      "published": "Sat, 19 Dec 2026 08:00:08 GMT"
+      "published": "Sat, 19 Dec 2026 05:00:07 GMT"
     },
     {
       "region": "중국",
@@ -76,30 +40,12 @@
     },
     {
       "region": "중국",
-      "title": "GraphicAnalysis: Key meeting sets course for China’s economy in 2027 - Global Times",
-      "title_ko": "GraphicAnalytic: 주요 회의에서 2027년 중국 경제의 방향 설정 - Global Times",
+      "title": "China Fends Off Another Push to Curb Its Cheap Exports - The New York Times",
+      "title_ko": "중국, 값싼 수출을 억제하려는 또 다른 노력을 막다 - The New York Times",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiMG9LTkRZUjVxY09mR0k5WWl0Z3VwUFNqeER6SnRYVFNoNDR3SkpjYmZ6QnZTa0hPNDYxSEdidzNfOGpIVHZZeFZKSGNkNWdXWk1telFyUHpFd3h3MFZsODRR?oc=5",
-      "source": "Global Times",
-      "published": "Wed, 16 Dec 2026 13:17:00 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China’s Economy Sputters Further, Leaving Exports as the Only Plus - WSJ",
-      "title_ko": "중국 경제는 더욱 위축되고 수출만이 플러스가 된다 - WSJ",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGN4QjV3dDdiUUlyYUhmMG5ZNlJkWDZlRlVyY243eXNsV1ZERzZBRUxJbDJiNk5ucjItejFscU92anVqcXAzQXZWOUxtX1hENkNzNWE0QVEyRm0xbU94Mjlfekp2N2xRRXBremFJQkRjQnZHYlg4dnFYMGw3cFVudkstYXZUNTRpYzh6aUpoS255Qy0zZ3kxZFhjVlJRelpRYndUNUdKR3k?oc=5",
-      "source": "WSJ",
-      "published": "Tue, 15 Dec 2026 04:12:00 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
-      "title_ko": "글로벌 경제 차트 작성: ECB, BOJ 금리 인상 - Bloomberg.com",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Sat, 19 Dec 2026 10:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3VweERUV2JHM3JvU1VDU2NvaXRBVFl6YVBHSGI3UFY0T3ZQUXhEZzExMlBBUUx0UXVONWRGTk16WVI0dzI2ZWxjalQzbnBXMFM1aEdhdV9XaEtEUmo0cC1xejc2M1BmdTRleGt2ZWhCYkhLanpNMWoxbTJ3ZUlGNDFtWVFZakE?oc=5",
+      "source": "The New York Times",
+      "published": "Wed, 16 Dec 2026 14:37:20 GMT"
     },
     {
       "region": "유럽",
@@ -108,12 +54,12 @@
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa3g5TmNlQVRXU2luUFdjU0YzdjZsUGVSY3QwWGowYTBXS0treEVsU2VMZlhMRHcxdTZPOEZnYkRkNi1FZjFSMXBKb0hVOFBwLXBNNmNLX0J0ZXE4TlJzX284ZVhHcmNCUFl2a1NRbkZHNjBJM2pKZ0xOQ3BudWRYTGdGdkl3ZXlZVkprWnN3?oc=5",
       "source": "Morningstar",
-      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+      "published": "Sun, 20 Dec 2026 01:28:06 GMT"
     },
     {
       "region": "유럽",
       "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes - WSJ",
-      "title_ko": "유럽 ​​중앙은행이 금리 인상을 주저하는 이유 - WSJ",
+      "title_ko": "유럽 ​​중앙은행이 금리 인상을 냉각시키는 이유 - WSJ",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORmc1RlRtSnUxNTF5WTdQdk5aNnR3ekNzb050bThoWEpsc2hGSGdZaHpoQkhOZGxsS3dlOGNRS3NuWkZtZVBUdGVsV1VBcXVOaWNtZUpWV2JDU3p0U05uZjhDRkxQakQ4VjE3QlhwYnloZGlwckYxNUpVNzZvRW53U2V6a3JtY1IxMTJFdHlFTkc?oc=5",
       "source": "WSJ",
@@ -121,21 +67,30 @@
     },
     {
       "region": "유럽",
-      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - AP News",
-      "title_ko": "유럽중앙은행(ECB), 이란 전쟁으로 심화되는 인플레이션 억제 위해 금리 4분의 1포인트 인상 - AP통신",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1F4VnZfU0pCOUJNcnMxb2NmY0x2MkliZzdsSWEyajdDNlJ2NnZPdEpRbEd0Q01Dazdfb0REN3JhbTljSVJzV2lBeHJkaFoxT0xDNTdwTmpzcGdRSS1waWpVY2FYdlJHQXBOaDJPdmRxR3RfUUQ4NXlGMWZ2Nm1VNk5xNG1MLUdlRWZRWXAzeW5wMHVHWjM3enEySGxzN0tU?oc=5",
-      "source": "AP News",
-      "published": "Thu, 17 Dec 2026 14:48:00 GMT"
-    },
-    {
-      "region": "유럽",
       "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
-      "title_ko": "유럽중앙은행(ECB), 영국 깜짝 금리 인상 이후 연준 따라 금리 인상 - CNBC",
+      "title_ko": "유럽중앙은행(ECB), 영국 깜짝 금리 인상 이후 연준 뒤따라 금리 인상 - CNBC",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
       "source": "CNBC",
       "published": "Thu, 17 Dec 2026 12:02:31 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
+      "title_ko": "글로벌 경제 차트 작성: ECB, BOJ 금리 인상 - Bloomberg",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
+      "source": "Bloomberg",
+      "published": "Sat, 19 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
+      "title_ko": "유럽중앙은행(ECB), 이란 전쟁으로 강화된 인플레이션을 억제하기 위해 금리를 1/4포인트 인상 - ABC 뉴스 - 속보, 최신 뉴스 및 비디오",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Thu, 17 Dec 2026 18:23:28 GMT"
     }
   ]
 }
