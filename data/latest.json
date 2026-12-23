@@ -1,7 +1,43 @@
 {
-  "date": "2026-12-23",
-  "updated_at": "2026-12-23T09:04:00.857855+09:00",
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24T08:54:44.138344+09:00",
   "articles": [
+    {
+      "region": "미국",
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+      "title_ko": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "source": "Reuters",
+      "published": "Wed, 23 Dec 2026 21:31:43 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+      "title_ko": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
+      "source": "Bloomberg.com",
+      "published": "Wed, 23 Dec 2026 21:40:57 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+      "title_ko": "Stocks Finish Higher on Positive US Economic News and Easing Trade Tensions - Barchart.com",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUUpVbzQ3WlVKejc1cEpFQkF1RkJIck94LWN3SnJybmtvNlluUzE2WUZqT3lSQ3BUSHJNTkRWUXlNSUlkVVpGbkRjdmYzMU5pMm1aNlMyNEw3OVZmV1dzR0RSaGNJX2hsNFF5N0t4TzNWSUtyd2dPV2xSdGFIUnBJX2VwRDA5Y2RybkNyZVVscVJKUGhlTmNMel9HVVVmZnBmOFFYbHNJLWoxeFF2Qlp5cGNBUGVCcVBCcG9J?oc=5",
+      "source": "Barchart.com",
+      "published": "Wed, 23 Dec 2026 21:33:44 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "US Stock Market Futures Hold Gains As US Economy Grows 4.3%, Jobless Claims Stay Low - NDTV Profit",
+      "title_ko": "US Stock Market Futures Hold Gains As US Economy Grows 4.3%, Jobless Claims Stay Low - NDTV Profit",
+      "translation_ok": false,
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQajhtcGVRNnNrQ1lqdzhTQ3FnYUYxTmhuSFRGakg0dXJQUWtJb25RMENnVDZpN0x0RUNHUHdCVjJsTHBtdW9DUFVLWFRPUzl3ZHFRLW4yMG0wZTZLbnRsWkFqLUhSb0NUaHJiRklsbVM0X0ZPM3lZQU52bXEzOEdNc1V2aVdWeDZvbUY3bmlGbFZZeE9CQUctNmJEQ0tRdm5MeGwzZ00weWxBTkN6OHEwUThuTi1fS25CYTFSeFJ6enZiSmxx0gHMAUFVX3lxTFBlaVp1SEZGYy1lRDF4b2Rmcl9tYTNKaU4teXNFOWE5RFBHdHFWYm1UNWxtSTlPdTRfZ2JkQVpUeWs4ODU3MGxjOU9LNlZlMTR1dkVacEtGXzhtS2dzRkdrbndua1ZNYVNFWVhXSkxHVl82SndmYzhUdDZJNVRXYnpqZE1lODViR0JxemdVVWlsVlVWQTJhUk1RQWdsSTFzRG1zbFFROEZQSlNxM3d1RkhPZmd1eGhXaHB4cDlGaFpoNEkxbjdQamZ5RFBBWg?oc=5",
+      "source": "NDTV Profit",
+      "published": "Wed, 23 Dec 2026 14:25:52 GMT"
+    },
     {
       "region": "미국",
       "title": "The stock market is not the economy. Or is it? - Marketplace.org",
@@ -12,40 +48,13 @@
       "published": "Fri, 18 Dec 2026 21:31:00 GMT"
     },
     {
-      "region": "미국",
-      "title": "Where The U.S. Economy Is Breaking (SPY) - Seeking Alpha",
-      "title_ko": "Where The U.S. Economy Is Breaking (SPY) - Seeking Alpha",
+      "region": "중국",
+      "title": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles - WSJ",
+      "title_ko": "The Year Record Exports Couldn’t Fix China’s Broader Economic Troubles - WSJ",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwYW5kWUg1clZaazFpb1RFZVRBUENLLUZfOE80ak44N0hqd0R1MFRDWGx2WkZCdFFPSTBRbU8zOWVxUGsxeW5ZaE1ibGI1aWtPZ2h3ZUR5U3lreWdKWWtTU2dIM3puZ0hKLXd3bDZFc2xfc21CRVF5X1gyeWtBZw?oc=5",
-      "source": "Seeking Alpha",
-      "published": "Tue, 22 Dec 2026 15:25:09 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-      "title_ko": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-      "source": "Invesco",
-      "published": "Tue, 15 Dec 2026 14:18:32 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-      "title_ko": "Stock Market Swings Won't Sink The Economy In 2027 — Here's Why - Forbes",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhTS1RLZUZESXp6azY1T0FDRXM3MVJ5ZWhVMVVlYkxNRERQazZ6R3JCR2szZEo2MHZzaS14UDJwYTBaRGhpUFBjakx0RUx0dnJTaTR4cDl4VTJXN1NHYVp6RFFySkpwMFgwbllBSVNGRVdJWmt4OEJ1T3YyMzVkenRlcU9iZmZta2pSMDA4TmFXT0pLOFU1Vlo2c2FpZDhuTm5pZC1KU0VtOVNDVzh2OUxkank?oc=5",
-      "source": "Forbes",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "title_ko": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWE5PUUFwMlk0N2xBaFl1RVVJeUxpcGJuNVdfZGp5dUdwNWRmNWJrUXBDcmgyTHZMNEdmeEpHc0hjSUlYM1RmNzV0ZG1ERjViOC1IUlkxNmF2UkQ0RFhQM0FOY1lSdXRDUkZwSTFTbncyTklhdEJUdTdibjBOSml4OFQ0SmlfSnJoRmtoMnFqM0g3WlpwS2F0RTZzQVAybGRQZzJJc3lXQXNCTlc1aEE?oc=5",
+      "source": "WSJ",
+      "published": "Wed, 23 Dec 2026 04:00:00 GMT"
     },
     {
       "region": "중국",
@@ -58,21 +67,12 @@
     },
     {
       "region": "중국",
-      "title": "China's GDP scale estimated to reach new height in 2026: official - China Daily",
-      "title_ko": "China's GDP scale estimated to reach new height in 2026: official - China Daily",
+      "title": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China - South China Morning Post",
+      "title_ko": "‘New Cold War’ in AI? How US chip bill could endanger trade truce with China - South China Morning Post",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xaXg0MnAtbF9IWUdzUHNsVURlTmdVR25CZkNTbHhVVUgxNFpiWXE1SS15amViZjBHSnd6Nm5IZlBIOUJ0WWh0eTVHT1o1RGhGWjFlNUc1dE0xcGlkd0Z1TmI4WFh2SEhnRHVScUc4TGMyQTBWdmRDZEpYcER6QQ?oc=5",
-      "source": "China Daily",
-      "published": "Sun, 20 Dec 2026 06:32:47 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "Retail sales in China’s tech hubs contract as workers fear job cuts - South China Morning Post",
-      "title_ko": "Retail sales in China’s tech hubs contract as workers fear job cuts - South China Morning Post",
-      "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMlBNOEEzZXpUU3prMzZhY1AxRU9oQ1ZPWlpoVkJhNGM3LWJlc1lsVms4aUZoMEtaT3paSGlYc1J4TG5qbmVuWGpST1V0YkdIZjZ1c0xiTk9qUmpDNmhpNXV3YW4zUjNyR2UtWk1FVlFqcHdVblVzODY3NFJxdmtlaDc0UEtSMXJUWVMwSUptcWFiakcwaTlkbWVVUWQ3WkdHN0RqMDhUbHhoZENWYVJHc3EyTV9jdFBRaTlTaHpEeDZ4Q0FXSWNVdVlvTmVUXzVucGfSAdIBQVVfeXFMUEZpWVpHZ0Rod3luZWVLalJXUlVzWHhaaGdqUkVsUTBNRDJvS1lPV3FPaU1iMTEyaGJ5RUd3RHIyczI4Y0NfY1hDdmVwLUx1R3ZycVlHamFncjRSQzlnUGdRTE5IRmV6c3p6aTVzcDNIclM1Z0ZMcV9GazA4ZVVqU24yeEg3MDNuM25ILUtoTVFOcHd3UmtvQ2tKSXpQVE5NWTd6TXREelpSYklxMXBFRTZHdmJVZjdZVi1QY20zV0pxWnhya1l0czB3dmxneW1vaS1n?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYWhUdFRUZlhrWkxWSEU5aDk0eWhlWlR4aHlBUG8xanZ2N3dlTktPYjRDZE5PMzgzWXBMbURlalRPLXFaNVpfUDI1amt2NzllZW1QeUQ1a3U4aXlMTmt6NU5QMUtnMThiMFFTSlFKODBKTk5Jdlc4bC1LcFFIMkR2T2I4UU5WTndBcko2Zm56T2kzb1V1UWxQV1dnZHZZTGNBMW5UVU1BUzdTd3dWaHBFYURSLWJ1NjVtNmNKbWVQbXFrM3B4TjBUdkVuUTJmWDloaGxqMUprU1p3d9IB2gFBVV95cUxQa3lnWTZZVGVwTTh2ajhfcG9sOUJvdDNIemV6Njl1cmRwTEhuUlFsVDBmZE5IZzd1WGttU3d1Z2xzUlZWWmhwOWdaY0R6cERVM0tLMGlmSFBaWFF5bU1zS1V1eGJ3T0xnVDhRaTd1N1ozUlVlUjVKRS12OGRWTVMzZExQdFNnN3RaWU5qQkduaUhEbGJLMGtzWXNCazhEWkRqeHdMaDNGWnNCTlMycXZFZHZhVnY3WmFMdUVnMHJLa3dVZmhNbno3NWNNRmlZZ0lYTTZ2ZEo0Tjc4QQ?oc=5",
       "source": "South China Morning Post",
-      "published": "Mon, 21 Dec 2026 00:00:18 GMT"
+      "published": "Wed, 23 Dec 2026 14:00:06 GMT"
     },
     {
       "region": "중국",
@@ -121,21 +121,21 @@
     },
     {
       "region": "유럽",
-      "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
-      "title_ko": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
+      "title": "Europe Outlook 2027 - A Year of Consequence - The Dark Side Of The Boom",
+      "title_ko": "Europe Outlook 2027 - A Year of Consequence - The Dark Side Of The Boom",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
-      "source": "CNBC",
-      "published": "Thu, 17 Dec 2026 12:02:31 GMT"
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc3dyejEtTGpia1RsT2lwc0dmbmJKY3V3dTk2VnRnNUxYZklzRGp0b2VCX2JaNmhnazJTYUFyWFJtRTRpR3NESnc5V245T3YtNFA2Vy0yVnBaLU9qUU5IVHZfR1g0NlQzNTlhTC01Ni0ydzkxVm94dkh5aWZ3S0lFbXlDdlIyS0doVjV1dGJR?oc=5",
+      "source": "The Dark Side Of The Boom",
+      "published": "Wed, 23 Dec 2026 10:30:46 GMT"
     },
     {
       "region": "유럽",
-      "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
-      "title_ko": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg.com",
+      "title": "European markets enter 2027 amid political, economic uncertainties - Anadolu Ajansı",
+      "title_ko": "European markets enter 2027 amid political, economic uncertainties - Anadolu Ajansı",
       "translation_ok": false,
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
-      "source": "Bloomberg.com",
-      "published": "Sat, 19 Dec 2026 10:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPczNJTUxRYkMtQ2FndnBTekRCRk0xbExfM3gyaDhzUnctY19tX2cwdF9vNDVoeFA4bExiVjNHMjRNRGFKNWdqRDkyb1lMR0V4NElRSnlpZzdJVVIxZXM1al9uc1ZoUVBULXhKNUFKWjFvQnhNQXBpcFJTc01rMnBMS2lDNmE3MndkU0ZlYVRwLWxBVS1yNkhiOXhJZXNVYjMyc2pEd1ljMkVjQQ?oc=5",
+      "source": "Anadolu Ajansı",
+      "published": "Wed, 23 Dec 2026 11:24:28 GMT"
     }
   ]
 }
