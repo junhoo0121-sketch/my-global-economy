@@ -1,15 +1,24 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31T09:45:14.746185+09:00",
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01T10:01:42.097017+09:00",
   "articles": [
     {
       "region": "미국",
-      "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled - WSJ",
-      "title_ko": "연준 관계자들은 이번 달 인플레이션 진전이 정체되는 것을 걱정했다 - WSJ",
+      "title": "Economy enters 2027 on solid footing, but inflation and housing risks loom - Los Angeles Times",
+      "title_ko": "경제는 탄탄한 기반을 바탕으로 2027년에 진입하지만 인플레이션과 주택 위험이 예상됩니다 - Los Angeles Times",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-      "source": "WSJ",
-      "published": "Wed, 30 Dec 2026 19:54:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0NBeloybDJxMUpCN3loaTZJaEh6UWR3S2FlbUttdTdBdlpkZE53OENfenZCZE5WYVYtU2IyWmlQUTlvd09zdTh6TGlUZlNZczhhdjBYXzVsQThYV3VDTmYxRFprV0ZPNXFLMFZhejlrQzhlcERTbTNQdzU5bGxveTVfdjhiNlRDWjJtRlB0bTY4V0Q0ZWp6czgzb0Y0S0QtLWVCVW8zZDNHUjhBNnltTFhZaS1DcFFGMlNn?oc=5",
+      "source": "Los Angeles Times",
+      "published": "Thu, 31 Dec 2026 18:34:25 GMT"
+    },
+    {
+      "region": "미국",
+      "title": "The Fed is Not Worried About the US Economy. Should Markets Be? - tastylive",
+      "title_ko": "연준은 미국 경제에 대해 걱정하지 않습니다. 시장은 그래야 하는가? - 맛있는 라이브",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSktRdkNocm5lSDRZZGp5MlBxVDhNelZRU1dfZ01BOC1Nc3ZCNkJjS3NtTGFzMHVmZV9RUzdJRVB6bUFHYXMyd2hTbjh4Xzk1Zk8wYUFONUppMzhRVjZuUmFRaG5PT3BwaEdNbWVneTVMMFdja3VLQlh5Q3NtSE5hdElqdjM4LTVPVTVkTDJEM09TLTBRYjNSQ1RvbmNOTlZjMG5z?oc=5",
+      "source": "tastylive",
+      "published": "Thu, 31 Dec 2026 10:35:51 GMT"
     },
     {
       "region": "미국",
@@ -22,102 +31,21 @@
     },
     {
       "region": "미국",
-      "title": "Prediction: If the S&P 500 Crashes in 2027, It Won't Be As Bad As These 5 Historic Bear Markets - Nasdaq",
-      "title_ko": "예측: 2027년 S&P 500이 폭락하더라도 이 5개의 역사적인 약세장만큼 나쁘지는 않을 것입니다 - Nasdaq",
+      "title": "Investment Outlook 2027: Stock Market Forecast for the Next 6 Months - U.S. News - Money",
+      "title_ko": "2027년 투자 전망: 향후 6개월간 주식 시장 전망 - U.S. News - Money",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnJ6ZDBzSXFMbGZXY1BhUG5xRFZFM0hENkpVM0dzaVlEdUdLcnhoSENCcnRtZVQ5UEtPZzVBclFSYUY3cUlpOENJX3hPRTltTHFaRm5IbmZsOGdGbW96OTFzOS1PTlF1bDJhOHJ4cURTZ195Nl9yX3M0UGlGcWpBN2FKdWdYclEwc1hlbjdicWpNX2Q2dDROUEk2MzA2cE9HcG4xVE4xa2dUN3ZJRFo4?oc=5",
-      "source": "Nasdaq",
-      "published": "Tue, 29 Dec 2026 09:50:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aVG5DUW56S0xlWmpKa0UxNHJfdlNsN0piNmswbFNfQ051QXJXTkN4cm5sN2NQazluejdpTEl5YVJqR2l5eHpjeVRxT29EYjNXNkZQY19ieXZsYlBCdy1reXNhYjEyYlhEU05nMTBDbXc1bEJaMHc?oc=5",
+      "source": "U.S. News - Money",
+      "published": "Thu, 31 Dec 2026 19:54:00 GMT"
     },
     {
       "region": "미국",
-      "title": "Citi wealth strategist reveals why the stock market sell-offs aren't a reason for investors to panic - Business Insider",
-      "title_ko": "Citi 자산 전략가가 주식 시장 매도가 투자자들이 패닉에 빠지는 이유가 아닌 이유를 밝혔습니다 - Business Insider",
+      "title": "The US Economy Is Strong, The Stock Market Is Steady, So Where Did All The M&A Deals Go? - Legal 500",
+      "title_ko": "미국 경제는 강하고 주식 시장은 안정적입니다. 그러면 M&A 거래는 모두 어디로 갔습니까? - 법률 500",
       "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVHdYNUZKZkF4aU50X0lGVnJUTUR3dWxxVDJwQkx6MUQ4VjROUV9wZGJHajJwaG11Z3hScDNIUnFzVEQ3QXVmaHI1SmNSX1pHN2c5TFpWT0JUQXBRVTFDbUlnZTN3ZFBRRnNqN2E1QnNBQ2ctVDZ5SFlqejZUVHc4cmlnd0V0MThDdTB4dVA3by0tLTFlWldmRl9Bcw?oc=5",
-      "source": "Business Insider",
-      "published": "Thu, 10 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "region": "미국",
-      "title": "A year of surprises: What 2026 taught investors about resilience - Invesco",
-      "title_ko": "놀라움의 해: 2026년에 투자자들에게 회복력에 대해 가르쳐 준 것 - Invesco",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnBfVUM0ZE42R01qWmlZNC1UMGZRVHdFYVp5MDVTeVROdXJYdEtfN3ByaUJwN3ZSdXY1clhacXRrbVBwaEs0R1VuTFNHN1VmczVDUEduS2oyYUhfNjAtNUp5UWpJUGl2UkFRR3dncXBxdXhVUFZyc2xIYUx1bkdYNTQtaDZOeUFpbzY5QV96eEltZEZJU0dQbXd2ZnI?oc=5",
-      "source": "Invesco",
-      "published": "Tue, 15 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China’s Economy: Barely Growing in 2026, Same or Worse in 2027 - Rhodium Group",
-      "title_ko": "중국 경제: 2026년에도 거의 성장하지 않을 것, 2027년에도 같거나 더 나빠질 것 - 로듐 그룹",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQkhlTjd5Q1dfcmJVVExkVEdtRkhVVGRUdlllSWlNZnp2T1poSkJVYkh5eE16MFg5TkpGWEtWTnhwclF5amo4Nk9iYklRalpYQ0s1WXJNM0JabGE4cTZ4cEFzWWF3UUd5S3pMcFU2ZnUzbzJ1aVFEUVBlVjROdFFkc2M2WGpDeUNsYldIQklR?oc=5",
-      "source": "Rhodium Group",
-      "published": "Mon, 28 Dec 2026 17:35:18 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "No panic over US chip ban as it may spur China’s breakthrough: state media - South China Morning Post",
-      "title_ko": "미국의 칩 금지 조치가 중국의 돌파구를 자극할 수 있으므로 당황하지 마세요: 국영 언론 - 사우스 차이나 모닝 포스트",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPT3ZWM2c1ejd5aXcwSG9vOHJGMFVwaE54M3oydmRnNG5EYi1ST2J1TDh2aGM0VVhFaXRleTBxdFhhVHJRdEFVSUY1WWxfbHdabzlPVGhMeGlMUTNZdlpqcXBXdEczSkVDOFd4WVVSZ0NTaTRZNVJrR3NxSUh6N0NBeGJoM3QyVF83bzhPbFFQZTZsQWd1M2hkSWtQNV9XbmxrQ2FNWWpHeG0tSS1oWkxvUHJPbGxVdzB4RjF1VWV5U05lbk52cEdj0gHHAUFVX3lxTFBjaTB0eVRuTEczRVZUS1ZlUlM4T0xseEE1OFhCczVpLVR6YmM3MjVucmVoWkxkUmloSXVXdEtOX1NQVFBwa09iMDJMZFZhMVRzUEtjclB4VXMza2FIcHJ6QmdaWGQxbVlubWtUeENTZTllbmVDWWJ1OXpBZzdUS2VsM2NCaVl6Z3NQUjF6aXZ3Z0NlMVh6V1Y5MU90WV9WeDJBUjlEYlZSaHJ3c3FXQkJKTTA4QU9jenVIa1R2ZWZ0WjdrbDNNYUE?oc=5",
-      "source": "South China Morning Post",
-      "published": "Wed, 30 Dec 2026 12:00:06 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China's GDP growth to decelerate to 4.4% in 2027, economists say - Nikkei Asia",
-      "title_ko": "이코노미스트들은 2027년 중국 GDP 성장률이 4.4%로 둔화될 것이라고 전망 - Nikkei Asia",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3MmVfb2hDcU9Hb0dYWmRIOEM3dGFzMFhSdmtGNU1IcGdLUjFQdmtGbUNBTlNSeWVyZ3Y4QWlOcG9yS0JJbDdzRlRObkZnODBwV2RnX0FWNjZ0RUo2cXFYOEtNcE1EenpBb1pMelBTRFFZX1FKa0JaSXNCejVrbm1vdTUxMHpUcVZNRFBuLVhB?oc=5",
-      "source": "Nikkei Asia",
-      "published": "Wed, 30 Dec 2026 06:01:00 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "China’s economy is entering 2027 burdened by consumers who won’t spend - Al Jazeera",
-      "title_ko": "2027년 중국 경제, 소비하지 않는 소비자 부담으로 진입 - Al Jazeera",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUXo2VXd0clFHd2pJUDdQYU1uLUk4OGtIZUhyc0RBS2cyNWY1UTN3cF9XaWFWcDlWYVllSzFCbFRrcnc5azNWd2lKcG53d3NzY1JDQnZ6Ui1HOU5UZWxFZGdlcUlmcGJVT0IxWGJRMGlnVGNRUUdYSlpEcWdpbEZjSTdoemtsVjZPbWoyNnhVM0pRSjJoeGsxRWRCQ1FfYWxFZi1CVmFmQWs1SEFrUDFNeTdVb9IBuAFBVV95cUxORGM2S2w4YlpyOGxTSXVGQ2NNQndtSURZUVp2d0NKcHlTcGxHX05ic3M5cjUtRGpHSUFiNmFmTldHaHUzWC1mNEZvcUJqb2tFTjlhUDNpV1hsOVJzWnAwZDVOcGZobkxkYTM3dk5nT24tSFdoR3dsMjZaQlVkazJtOUJSWTZWbnprSVBXNElIVldpX0tpaVY2dUdpT1diSEZadzdTWnFvU0ctTUt1WkRla01fcXZid0NL?oc=5",
-      "source": "Al Jazeera",
-      "published": "Mon, 28 Dec 2026 02:11:08 GMT"
-    },
-    {
-      "region": "중국",
-      "title": "From ‘big’ to ‘strong’: how China overtook Germany in machinery trade - South China Morning Post",
-      "title_ko": "'큰 것'에서 '강한 것'으로: 중국이 기계 무역에서 어떻게 독일을 추월했는지 - South China Morning Post",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEJPS2huOXMweDJWakhmU01ZOU5EUmRudmY4dm5RdWg4eml1TFllYUhTN2gzVjlBTDhIWk9xcGNsSGcwSnJFN2huZzZSdVlKbkpleFNqTjNNeFJCWUh3dDlxWFh2dC0xc2wxd0xrenVaOUpNVGtLbzdnaHBsWTlmeDBSNEFaRDRLUkl6TVFNNWNCaTVzTDVIM3RkT24yRnNvWXp4aUE1UF9VT2NCVWZpTTdNUEJjZS0zY3QzTHN30gG-AUFVX3lxTFBtNC1yQXVIUDA4QTNvWno0bnFqRVJ0VDg5WjI4Z1hmaGNhdmRxcWRSdEkza096ZjdYUW9HaldCelBGcmdqalg2VHVmcHZMZGduOFBhNzN4OTZyNWl6M3RCZm5WSlF6Zm9HNFhjcTNpNUc5V3FZd3hGMzRXcXYyVmRVN0l6cGZITVZKbmMxLUNRRUhiWnZCRDFJRXNkX0haYXdyaFdTSnJMbDBtd1JfaHpNRm45YW5fY2Y3WF8tcEE?oc=5",
-      "source": "South China Morning Post",
-      "published": "Mon, 28 Dec 2026 22:00:20 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "An opportunity to stocktake and strengthen the governance and policies of the European Central Bank - Bruegel",
-      "title_ko": "유럽중앙은행의 거버넌스와 정책을 조사하고 강화할 수 있는 기회 - Bruegel",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbE5KVlpSUEdyNXBrY0g2LXVFY1hMTTUwdllzTC13c0cyalB0cGJQRVNBNGJsMXVSclpObEdKU296ZjdXckoxNW9vOF81bVpGUTlxZkZwR2NmQmtYaE9MTnQ4QTBxVjZpN1dSSVgzMUFaaWhILW1PSjZrNkJ3SzFnZFA3UFc5cW90bkVac2lnakpCdFZyY2x0QzhjRi0wbjR4aTZPemZWMm1Od3BZb2t4MlEzQktJdzBTVC1B?oc=5",
-      "source": "Bruegel",
-      "published": "Fri, 25 Dec 2026 00:22:52 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Panel remarks about the European economy during a discussion on the global economic outlook at the World Economic Forum - European Central Bank",
-      "title_ko": "세계 경제 포럼에서 세계 경제 전망에 대한 토론 중 유럽 경제에 대한 패널 발언 - 유럽 중앙 은행",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcDhZSkFqUkU4TzM1SXRkTHRCQlBLQXFZVkJBYjVvZzF5cXpJSnRNOXh5amJhVjVzSi1KRG9IWTBiZVdxVWtXSWV3ZkYwWlpya3ZoZENDbTNoUFZ6TWlKQUxSak1yMmlJSzZDUkNnUXo5VTZJRHAzQm85T0xMbVVBMDRpT2xZSFNKOUE?oc=5",
-      "source": "European Central Bank",
-      "published": "Wed, 19 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "region": "유럽",
-      "title": "Europe's economic resilience gives ECB greater room to move rates, Lagarde says - Reuters",
-      "title_ko": "라가르드는 유럽의 경제적 회복력으로 인해 ECB가 금리를 변동시킬 수 있는 여지가 더 커졌다고 말했습니다. - Reuters",
-      "translation_ok": true,
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcUszT2lMQnNpaUxGbFpJNG1KMDJJNmF4ZUJKX1g3ejBKbGhxbTRIWGNOTHBBbzA3enRTUFZDLTR6ek1fRnZLV3RUOTdGRFg2V3JOYUVSUFlhOTY5bFo5Y1JvX1V1OFRyTUZCZElwaDRTOVpSWTdITXg0YjZZeWZpWk03U0Rxcy04MzFPRUlIaVM0U0FIOFFfX01BNmpSZmx5OWFBTjZFNEdaQ25RZUJaTjlNOC14Um1LaVpaazJ2Qjh3aTZVMkE?oc=5",
-      "source": "Reuters",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT"
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMFUzME92Mjc2UDFzaXdpTWxXWTlkUzBoMUlxOFRhVUFrSVhVeS1mLVhseUd3LUYtWS11Njc2VGxOQUpMNWZ4NU9fb05SV3pQcDAyZlliOFA5ekVXMThPVmZYU0Z1dTJwMUlQYWFHTWp0SGlnQ3lnWjB0Qmx0akl2Q0thTDFZcUdFR1RqbzRLZ0JkMkJxcnV6bU9HSUF5dGUxdm1TSVR5RTVMSXdzeXpVRmx1S3JYem1Ta09vbEVBMDhCeVJYNjJTU0twM3RhQmE5MFFXMFQwWDlGY1J2c3RiLVh6M3VBV19sOWlRNEpwZjQwcHpC?oc=5",
+      "source": "Legal 500",
+      "published": "Wed, 30 Dec 2026 19:53:03 GMT"
     },
     {
       "region": "유럽",
@@ -130,12 +58,39 @@
     },
     {
       "region": "유럽",
+      "title": "An opportunity to stocktake and strengthen the governance and policies of the European Central Bank - Bruegel",
+      "title_ko": "유럽중앙은행의 거버넌스와 정책을 조사하고 강화할 수 있는 기회 - Bruegel",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbE5KVlpSUEdyNXBrY0g2LXVFY1hMTTUwdllzTC13c0cyalB0cGJQRVNBNGJsMXVSclpObEdKU296ZjdXckoxNW9vOF81bVpGUTlxZkZwR2NmQmtYaE9MTnQ4QTBxVjZpN1dSSVgzMUFaaWhILW1PSjZrNkJ3SzFnZFA3UFc5cW90bkVac2lnakpCdFZyY2x0QzhjRi0wbjR4aTZPemZWMm1Od3BZb2t4MlEzQktJdzBTVC1B?oc=5",
+      "source": "Bruegel",
+      "published": "Fri, 25 Dec 2026 00:22:52 GMT"
+    },
+    {
+      "region": "유럽",
       "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation - Financial Times",
       "title_ko": "ECB 신임 총재, 공공부채와 인플레이션으로 '불 세례' 직면 - 파이낸셜타임스",
       "translation_ok": true,
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
       "source": "Financial Times",
       "published": "Sun, 27 Dec 2026 05:01:47 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
+      "title_ko": "유럽중앙은행(ECB), 영국 깜짝 금리 인상 이후 연준 뒤따라 금리 인상 - CNBC",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
+      "source": "CNBC",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "region": "유럽",
+      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
+      "title_ko": "유럽중앙은행(ECB), 이란 전쟁으로 심화되는 인플레이션을 억제하기 위해 금리를 1/4포인트 인상 - ABC 뉴스 - 속보, 최신 뉴스 및 비디오",
+      "translation_ok": true,
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
     }
   ]
 }
